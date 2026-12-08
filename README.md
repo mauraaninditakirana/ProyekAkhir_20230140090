@@ -76,6 +76,17 @@ spark-submit code/07_analisis_error.py data/dashboard/pm25_prediksi_lag.csv
 Catatan: memori Spark harus diberikan lewat `--driver-memory` pada `spark-submit`;
 pengaturan `spark.driver.memory` di dalam kode tidak berlaku untuk mode ini.
 Hasil keluaran tiap langkah tersimpan di folder `docs/`.
+HDFS harus aktif di `hdfs://localhost:9000`. Jika alamat HDFS berbeda, sesuaikan
+variabel `BASE`/`RAW`/`IN` pada skrip.
+
+**Visualisasi.** Buka CSV di `data/dashboard/` dengan Tableau Public:
+- `pm25_prediksi.csv` — prediksi model awal pada data uji acak.
+- `pm25_prediksi_lag.csv` — prediksi model akhir pada data uji November–Desember,
+  berisi kolom prediksi Random Forest, GBT, dan persistensi.
+- `perbandingan_model.csv` — metrik tiap model untuk grafik perbandingan.
+
+Kolom `selisih` dihitung sebagai `pm25_prediksi - pm25_aktual`
+(positif = prediksi terlalu tinggi, negatif = terlalu rendah).
 
 ## Struktur folder
 ```
@@ -104,8 +115,24 @@ Struktur di HDFS:
 ├── model/      rf_pm25 (model awal), lag_pm25_terbaik (model akhir)
 └── pred/       hasil prediksi data uji (Parquet)
 ```
+## Hasil model awal (pembagian acak 80:20, seed 42)
+| Ukuran | Hasil |
+|---|---:|
+| Baris data latih | 268.736 |
+| Baris data uji | 66.616 |
+| RMSE model (µg/m³) | 4,716 |
+| MAE model (µg/m³) | 2,828 |
+| R² | 0,331 |
+| RMSE baseline rata-rata (µg/m³) | 5,764 |
 
-## Hasil model akhir (data uji November–Desember 2025)
+Model awal hanya memakai koordinat, negara bagian, bulan, dan hari dalam tahun,
+sehingga prediksinya cenderung mendekati rata-rata: terlalu tinggi pada hari
+bersih dan terlalu rendah pada hari dengan PM2.5 tinggi (lihat
+`docs/analisis_error_awal.txt`). Pembagian acak juga membuat evaluasi lebih
+optimistis karena hari-hari berdekatan bisa muncul di data latih dan uji.
+Hal ini diperbaiki pada model akhir di bawah.
+
+## Hasil model akhir (data uji November–Desember 2026)
 | Model | RMSE | MAE | R² |
 |---|---|---|---|
 | Baseline rata-rata data latih | 4,922 | 3,653 | −0,001 |
