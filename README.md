@@ -1,18 +1,27 @@
-# Prediksi Kadar PM2.5 Harian dari Data Stasiun Pemantau Udara US EPA dengan Apache Spark
+# Estimasi Kadar PM2.5 Harian dari Data Stasiun Pemantau Udara US EPA dengan Apache Spark
 
 Proyek Akhir Analisis Big Data — Maura Anindita Kirana (20230140090),
 Program Studi Teknologi Informasi, Universitas Muhammadiyah Yogyakarta.
 
 ## Deskripsi
-Pipeline big data end-to-end (batch) untuk memprediksi kadar PM2.5 harian per stasiun
-pemantau udara US EPA tahun 2025: unduh data → simpan di HDFS → preprocessing dengan
-PySpark → pembuatan fitur riwayat (lag) → pemodelan dengan Spark MLlib → ekspor CSV
-untuk dashboard Tableau.
+Pipeline big data end-to-end (batch) untuk memperkirakan kadar PM2.5 harian di setiap
+stasiun pemantau udara US EPA tahun 2025: unduh data → simpan di HDFS → preprocessing
+dengan PySpark → pembuatan fitur → pemodelan dengan Spark MLlib → ekspor CSV untuk
+dashboard Tableau.
 
-Model awal (Random Forest dengan fitur lokasi dan waktu) cenderung menebak dekat
-rata-rata. Model akhir menambahkan fitur riwayat pengukuran (PM2.5 hari-hari
-sebelumnya per stasiun dan per negara bagian), memakai pembagian data berdasarkan waktu,
-dan membandingkan Random Forest dengan Gradient Boosted Trees serta tiga baseline.
+Model memperkirakan PM2.5 suatu stasiun pada hari tertentu dari:
+- **riwayat stasiun itu sendiri** (PM2.5 1–3 hari sebelumnya, rata-rata 7 dan 30 hari), dan
+- **pengukuran stasiun-stasiun tetangga** pada hari yang sama dan sehari sebelumnya
+  (5 stasiun terdekat dalam radius 150 km, dirata-rata dengan bobot jarak).
+
+Nilai stasiun yang diperkirakan tidak pernah dipakai sebagai fitur. Kegunaannya antara
+lain mengisi data saat alat sebuah stasiun rusak dan memperkirakan PM2.5 di lokasi
+sekitar stasiun.
+
+Perkembangan model:
+1. **Model awal** (lokasi + waktu, pembagian acak): R² 0,331, prediksi mendekati rata-rata.
+2. **+ fitur riwayat**, pembagian berdasarkan waktu: R² 0,460.
+3. **+ fitur stasiun tetangga (model akhir)**: R² 0,821.
 
 ## Sumber data
 | Keterangan | Isi |
@@ -33,6 +42,8 @@ Data mentah tidak disimpan di repositori karena ukurannya besar. Unduh dengan
 - Hadoop 3.4.1 (HDFS, mode pseudo-distributed di `localhost:9000`)
 - Apache Spark 3.5.x
 - Python 3 dengan virtual environment berisi `pyspark`, `numpy`, `pandas`
+- `wget` dan `unzip` (untuk mengunduh dan mengekstrak data)
+- Tableau Public (dashboard visualisasi)
 
 ```bash
 python3 -m venv ~/venv-bigdata
@@ -41,6 +52,9 @@ pip install pyspark==3.5.* numpy pandas
 ```
 
 ## Langkah menjalankan
+Clone repositori ke folder home (`~/ProyekAkhir_20230140090`), karena skrip ingest
+memakai path tersebut.
+
 Setiap membuka terminal baru:
 ```bash
 jps                                  # cek HDFS; jika NameNode tidak ada:
@@ -63,26 +77,32 @@ spark-submit --driver-memory 4g code/03_preprocessing.py
 # 4. Model awal (Random Forest, fitur lokasi + waktu, split acak)
 spark-submit --driver-memory 4g code/04_modeling.py
 
-# 5. Fitur riwayat (lag) → /proyek_akhir/pm25/features (Parquet)
+# 5. Fitur riwayat (lag) → /proyek_akhir/pm25/features/pm25_fitur.parquet
 spark-submit --driver-memory 4g code/05_fitur_lag.py
 
-# 6. Model akhir: baseline vs Random Forest vs GBT (split waktu)
-spark-submit --driver-memory 4g code/06_modeling_lag.py
+# 6. Fitur stasiun tetangga → /proyek_akhir/pm25/features/pm25_fitur_spasial.parquet
+spark-submit --driver-memory 4g code/06_fitur_spasial.py
 
-# 7. Analisis kesalahan per desil
-spark-submit code/07_analisis_error.py data/dashboard/pm25_prediksi.csv
-spark-submit code/07_analisis_error.py data/dashboard/pm25_prediksi_lag.csv
+# 7. Model akhir: 5 baseline vs RF, GBT, Regresi Linear (split waktu)
+spark-submit --driver-memory 4g code/07_modeling_akhir.py
+
+# 8. Analisis kesalahan per desil
+spark-submit code/08_analisis_error.py data/dashboard/pm25_prediksi.csv
+spark-submit code/08_analisis_error.py data/dashboard/pm25_prediksi_akhir.csv
 ```
+`code/cek_fitur_spasial.py` adalah eksplorasi kelayakan fitur stasiun tetangga
+(opsional, dijalankan setelah langkah 5).
+
 Catatan: memori Spark harus diberikan lewat `--driver-memory` pada `spark-submit`;
 pengaturan `spark.driver.memory` di dalam kode tidak berlaku untuk mode ini.
-Hasil keluaran tiap langkah tersimpan di folder `docs/`.
 HDFS harus aktif di `hdfs://localhost:9000`. Jika alamat HDFS berbeda, sesuaikan
-variabel `BASE`/`RAW`/`IN` pada skrip.
+variabel `BASE`/`RAW`/`IN` pada skrip. Hasil keluaran tiap langkah tersimpan di `docs/`.
 
 **Visualisasi.** Buka CSV di `data/dashboard/` dengan Tableau Public:
 - `pm25_prediksi.csv` — prediksi model awal pada data uji acak.
-- `pm25_prediksi_lag.csv` — prediksi model akhir pada data uji November–Desember,
-  berisi kolom prediksi Random Forest, GBT, dan persistensi.
+- `pm25_prediksi_akhir.csv` — prediksi model akhir pada data uji November–Desember,
+  berisi kolom prediksi semua model (`pred_rf`, `pred_gbt`, `pred_linear`,
+  `pred_rf_lag`) dan baseline (`pred_persistensi`, `pred_tetangga`).
 - `perbandingan_model.csv` — metrik tiap model untuk grafik perbandingan.
 
 Kolom `selisih` dihitung sebagai `pm25_prediksi - pm25_aktual`
@@ -95,10 +115,12 @@ ProyekAkhir_20230140090/
 │   ├── 01_ingest_hdfs.sh        unduh data EPA dan unggah ke HDFS
 │   ├── 02_eksplorasi.py         eksplorasi data mentah
 │   ├── 03_preprocessing.py      pembersihan data
-│   ├── 04_modeling.py           model awal (tanpa fitur lag)
-│   ├── 05_fitur_lag.py          pembuatan fitur riwayat
-│   ├── 06_modeling_lag.py       model akhir dan perbandingan model
-│   └── 07_analisis_error.py     analisis kesalahan per desil
+│   ├── 04_modeling.py           model awal (tanpa fitur riwayat/tetangga)
+│   ├── 05_fitur_lag.py          fitur riwayat per stasiun dan negara bagian
+│   ├── 06_fitur_spasial.py      fitur stasiun tetangga
+│   ├── 07_modeling_akhir.py     model akhir dan perbandingan model
+│   ├── 08_analisis_error.py     analisis kesalahan per desil
+│   └── cek_fitur_spasial.py     eksplorasi kelayakan fitur tetangga
 ├── data/
 │   ├── raw/                     data mentah (tidak di-commit)
 │   ├── sample/                  sampel 1.000 baris data bersih
@@ -111,10 +133,11 @@ Struktur di HDFS:
 /proyek_akhir/pm25/
 ├── raw/        CSV mentah
 ├── clean/      data bersih (Parquet)
-├── features/   data + fitur lag (Parquet)
-├── model/      rf_pm25 (model awal), lag_pm25_terbaik (model akhir)
-└── pred/       hasil prediksi data uji (Parquet)
+├── features/   pm25_fitur.parquet, pm25_fitur_spasial.parquet
+├── model/      rf_pm25 (model awal), pm25_terbaik (model akhir)
+└── pred/       pm25_prediksi.parquet (awal), pm25_prediksi_akhir.parquet (akhir)
 ```
+
 ## Hasil model awal (pembagian acak 80:20, seed 42)
 | Ukuran | Hasil |
 |---|---:|
@@ -126,20 +149,25 @@ Struktur di HDFS:
 | RMSE baseline rata-rata (µg/m³) | 5,764 |
 
 Model awal hanya memakai koordinat, negara bagian, bulan, dan hari dalam tahun,
-sehingga prediksinya cenderung mendekati rata-rata: terlalu tinggi pada hari
-bersih dan terlalu rendah pada hari dengan PM2.5 tinggi (lihat
-`docs/analisis_error_awal.txt`). Pembagian acak juga membuat evaluasi lebih
-optimistis karena hari-hari berdekatan bisa muncul di data latih dan uji.
-Hal ini diperbaiki pada model akhir di bawah.
+sehingga prediksinya cenderung mendekati rata-rata: terlalu tinggi pada hari bersih
+dan terlalu rendah pada hari dengan PM2.5 tinggi (lihat `docs/analisis_error_awal.txt`).
+Pembagian acak juga membuat evaluasi lebih optimistis karena hari-hari berdekatan bisa
+muncul di data latih dan uji.
 
-## Hasil model akhir (data uji November–Desember 2026)
-| Model | RMSE | MAE | R² |
-|---|---|---|---|
-| Baseline rata-rata data latih | 4,922 | 3,653 | −0,001 |
-| Baseline persistensi (= kemarin) | 4,072 | 2,840 | 0,315 |
-| Baseline rata-rata 7 hari | 4,292 | 3,091 | 0,239 |
-| **Random Forest** | **3,614** | **2,555** | **0,460** |
-| Gradient Boosted Trees | 3,892 | 2,603 | 0,374 |
+## Hasil model akhir (data uji November–Desember 2025)
+Data latih Januari–Oktober (278.054 baris), data uji November–Desember (56.255 baris).
 
-Satuan RMSE dan MAE: µg/m³. Data latih Januari–Oktober (278.054 baris),
-data uji November–Desember (56.255 baris).
+| Model | RMSE | MAE | R² | Bias 10% tertinggi |
+|---|---:|---:|---:|---:|
+| Baseline rata-rata data latih | 4,922 | 3,653 | −0,001 | −10,662 |
+| Baseline persistensi (= kemarin) | 4,072 | 2,840 | 0,315 | −3,797 |
+| Baseline rata-rata 7 hari | 4,292 | 3,091 | 0,239 | −6,828 |
+| Baseline tetangga hari ini | 2,882 | 1,805 | 0,657 | −2,434 |
+| Baseline kemarin + perubahan tetangga | 2,575 | 1,616 | 0,726 | −1,028 |
+| Random Forest (fitur riwayat saja) | 3,615 | 2,557 | 0,460 | −5,477 |
+| Regresi Linear (riwayat + tetangga) | 2,206 | 1,389 | 0,799 | −2,259 |
+| Gradient Boosted Trees (riwayat + tetangga) | 2,278 | 1,276 | 0,786 | −1,676 |
+| **Random Forest (riwayat + tetangga)** | **2,080** | **1,280** | **0,821** | **−1,917** |
+
+Satuan RMSE, MAE, dan bias: µg/m³. Rincian per desil ada di
+`docs/analisis_error_akhir.txt`.

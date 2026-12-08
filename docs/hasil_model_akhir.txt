@@ -1,0 +1,60 @@
+Data latih (Jan-Okt): 278,054 baris
+Data uji   (Nov-Des): 56,255 baris
+
+Melatih RF (lag saja) ...
+Selesai dalam 102 detik
+Pentingnya fitur, 6 teratas:
+  lag1                 0.263
+  nilai_terakhir       0.207
+  state_lag1           0.129
+  state_idx            0.065
+  state_roll3          0.060
+  lag2                 0.053
+
+Melatih Regresi Linear (lag+spasial) ...
+Selesai dalam 5 detik
+Koefisien terbesar (nilai mutlak), 6 teratas:
+  tetangga_hari_ini    0.358
+  perubahan_tetangga   0.254
+  lag1_plus_perubahan  0.226
+  site_mean            0.169
+  tetangga_kemarin     0.157
+  state_lain           0.130
+
+Melatih RF (lag+spasial) ...
+Selesai dalam 107 detik
+Pentingnya fitur, 6 teratas:
+  lag1_plus_perubahan  0.357
+  tetangga_hari_ini    0.222
+  county_lain          0.131
+  state_lain           0.068
+  lag1                 0.029
+  perubahan_tetangga   0.028
+
+Melatih GBT (lag+spasial) ...
+Selesai dalam 81 detik
+Pentingnya fitur, 6 teratas:
+  lag1_plus_perubahan  0.260
+  state_idx            0.128
+  tetangga_hari_ini    0.117
+  state_lain           0.052
+  perubahan_tetangga   0.043
+  state_roll3          0.042
+
+== Perbandingan model pada data uji (Nov-Des 2025) ==
+Model                             RMSE     MAE      R2   Bias 10% tertinggi
+Baseline rata-rata latih         4.922   3.653  -0.001              -10.662
+Baseline persistensi             4.072   2.840   0.315               -3.797
+Baseline rata-rata 7 hari        4.292   3.091   0.239               -6.828
+Baseline tetangga hari ini       2.882   1.805   0.657               -2.434
+Baseline kemarin+perubahan       2.575   1.616   0.726               -1.028
+RF (lag saja)                    3.615   2.557   0.460               -5.477
+Regresi Linear (lag+spasial)     2.206   1.389   0.799               -2.259
+RF (lag+spasial)                 2.080   1.280   0.821               -1.917
+GBT (lag+spasial)                2.278   1.276   0.786               -1.676
+
+Model terbaik: RF (lag+spasial)
+Model tersimpan di HDFS: hdfs://localhost:9000/proyek_akhir/pm25/model/pm25_terbaik
+Prediksi tersimpan di HDFS: hdfs://localhost:9000/proyek_akhir/pm25/pred/pm25_prediksi_akhir.parquet
+Data dashboard: data/dashboard/pm25_prediksi_akhir.csv (56,255 baris)
+Perbandingan model: data/dashboard/perbandingan_model.csv

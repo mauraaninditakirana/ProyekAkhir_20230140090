@@ -1,6 +1,10 @@
 model,rmse,mae,r2,bias_10persen_tertinggi
 Baseline rata-rata latih,4.9224,3.6532,-0.0014,-10.662
-Baseline persistensi,4.0722,2.8396,0.3146,-3.7949
-Baseline rata-rata 7 hari,4.292,3.0913,0.2387,-6.8274
-Random Forest,3.6136,2.5549,0.4603,-5.4255
-GBT,3.8923,2.6028,0.3739,-4.8289
+Baseline persistensi,4.0722,2.8396,0.3146,-3.7967
+Baseline rata-rata 7 hari,4.292,3.0913,0.2387,-6.8281
+Baseline tetangga hari ini,2.8818,1.8054,0.6568,-2.4343
+Baseline kemarin+perubahan,2.5755,1.6158,0.7259,-1.028
+RF (lag saja),3.6148,2.5567,0.46,-5.4767
+Regresi Linear (lag+spasial),2.2065,1.3891,0.7988,-2.259
+RF (lag+spasial),2.0798,1.2801,0.8212,-1.9172
+GBT (lag+spasial),2.2778,1.2764,0.7856,-1.6759
