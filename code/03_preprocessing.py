@@ -1,6 +1,7 @@
 # 03_preprocessing.py
 # Membersihkan data PM2.5 EPA dari HDFS dengan PySpark, mencatat jumlah baris
 # tiap langkah, lalu menyimpan hasil bersih ke HDFS (Parquet).
+from pathlib import Path
 from pyspark.sql import SparkSession, functions as F
 
 spark = (SparkSession.builder.master("local[*]").appName("preprocessing_pm25")
@@ -73,6 +74,7 @@ final.write.mode("overwrite").parquet(OUT)
 print("\nTersimpan di HDFS:", OUT)
 import csv
 rows = final.orderBy(F.rand(42)).limit(1000).collect()
+Path(SAMPLE).parent.mkdir(parents=True, exist_ok=True)
 with open(SAMPLE, "w", newline="") as f:
     w = csv.writer(f)
     w.writerow(final.columns)

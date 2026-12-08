@@ -4,3 +4,4 @@ __pycache__/
 *.zip
 *.csv
 !data/sample/*.csv
+!data/dashboard/*.csv
