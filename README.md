@@ -171,3 +171,5 @@ Data latih Januari–Oktober (278.054 baris), data uji November–Desember (56.2
 
 Satuan RMSE, MAE, dan bias: µg/m³. Rincian per desil ada di
 `docs/analisis_error_akhir.txt`.
+
+**Dashboard Tableau Public:** <https://public.tableau.com/app/profile/maura.anindita.kirana/viz/DashboardPM2_5-20230140090/Dashboard1#1>
