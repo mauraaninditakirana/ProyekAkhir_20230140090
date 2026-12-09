@@ -1,4 +1,4 @@
-# Estimasi Kadar PM2.5 Harian dari Data Stasiun Pemantau Udara US EPA dengan Apache Spark
+# Prediksi Kadar PM2.5 Harian dari Data Stasiun Pemantau Udara US EPA dengan Apache Spark
 
 Proyek Akhir Analisis Big Data — Maura Anindita Kirana (20230140090),
 Program Studi Teknologi Informasi, Universitas Muhammadiyah Yogyakarta.
