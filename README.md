@@ -31,7 +31,9 @@ Perkembangan model:
 | Tautan unduhan | https://aqs.epa.gov/aqsweb/airdata/daily_88101_2025.zip |
 | Halaman sumber | https://aqs.epa.gov/aqsweb/airdata/download_files.html |
 | Ukuran | 8,2 MB (zip), 279 MB (CSV), 758.834 baris, 29 kolom |
-| Lisensi | Data publik pemerintah AS (domain publik) |
+| Lisensi | Domain publik. Menurut FAQ resmi EPA AirData, data boleh dipakai tanpa meminta izin: https://www.epa.gov/outdoor-air-quality-data/do-i-need-request-permission-use-monitoring-data-and-graphics-airdata |
+| Tanggal unduh | 5 November 2026 (unduhan pertama untuk eksplorasi: 22 Oktober 2026) |
+| Sitasi | U.S. Environmental Protection Agency, "Air Quality System Data Mart," https://www.epa.gov/outdoor-air-quality-data. Diakses 12 Desember 2026. |
 
 Data mentah tidak disimpan di repositori karena ukurannya besar. Unduh dengan
 `code/01_ingest_hdfs.sh` (lihat langkah menjalankan).
@@ -48,8 +50,9 @@ Data mentah tidak disimpan di repositori karena ukurannya besar. Unduh dengan
 ```bash
 python3 -m venv ~/venv-bigdata
 source ~/venv-bigdata/bin/activate
-pip install pyspark==3.5.* numpy pandas
+pip install "pyspark==3.5.*" numpy pandas setuptools
 ```
+setuptools wajib dipasang karena pyspark.ml di Python 3.12 membutuhkan distutils.
 
 ## Langkah menjalankan
 Clone repositori ke folder home (`~/ProyekAkhir_20230140090`), karena skrip ingest
@@ -61,6 +64,12 @@ jps                                  # cek HDFS; jika NameNode tidak ada:
 start-dfs.sh
 source ~/venv-bigdata/bin/activate   # wajib: pyspark.ml butuh numpy dari venv
 cd ~/ProyekAkhir_20230140090
+```
+Jika `start-dfs.sh` gagal (biasanya karena SSH tidak aktif di WSL), nyalakan secara manual:
+
+```bash
+hdfs --daemon start namenode
+hdfs --daemon start datanode
 ```
 
 Urutan pipeline:
