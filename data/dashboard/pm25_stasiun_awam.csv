@@ -1,0 +1,1026 @@
+latitude,longitude,negara_bagian,kabupaten,jumlah_hari,persen_tepat,status
+18.009558,-66.627249,Puerto Rico,Ponce,19,89.5,Sering tepat
+18.198712,-66.052237,Puerto Rico,Caguas,19,94.7,Hampir selalu tepat
+18.383983,-65.618888,Puerto Rico,Fajardo,19,89.5,Sering tepat
+18.420089,-66.150615,Puerto Rico,Bayamon,15,100.0,Hampir selalu tepat
+18.440095,-66.11446,Puerto Rico,Guaynabo,19,100.0,Hampir selalu tepat
+19.060655,-155.579159,Hawaii,Hawaii,60,100.0,Hampir selalu tepat
+19.117561,-155.778136,Hawaii,Hawaii,61,96.7,Hampir selalu tepat
+19.2039,-155.480183,Hawaii,Hawaii,60,98.3,Hampir selalu tepat
+19.4308,-155.2578,Hawaii,Hawaii,26,84.6,Sering tepat
+19.509778,-155.913417,Hawaii,Hawaii,61,100.0,Hampir selalu tepat
+19.555444,-155.102028,Hawaii,Hawaii,61,100.0,Hampir selalu tepat
+19.611914,-155.055037,Hawaii,Hawaii,61,98.4,Hampir selalu tepat
+19.618158,-155.971242,Hawaii,Hawaii,61,100.0,Hampir selalu tepat
+19.717562,-155.11053,Hawaii,Hawaii,61,98.4,Hampir selalu tepat
+19.977467,-155.798067,Hawaii,Hawaii,61,98.4,Hampir selalu tepat
+20.780997,-156.446373,Hawaii,Maui,52,100.0,Hampir selalu tepat
+20.869627,-156.493626,Hawaii,Maui,59,100.0,Hampir selalu tepat
+21.303382,-157.871171,Hawaii,Honolulu,56,98.2,Hampir selalu tepat
+21.30758,-157.85542,Hawaii,Honolulu,58,98.3,Hampir selalu tepat
+21.323745,-158.088613,Hawaii,Honolulu,61,100.0,Hampir selalu tepat
+25.47823,-80.483739,Florida,Miami-Dade,61,78.7,Sering tepat
+25.794222,-80.215556,Florida,Miami-Dade,61,86.9,Sering tepat
+25.900968,-97.507788,Texas,Cameron,61,75.4,Sering tepat
+25.941944,-80.326389,Florida,Miami-Dade,20,95.0,Hampir selalu tepat
+26.053889,-80.256944,Florida,Broward,61,100.0,Hampir selalu tepat
+26.071097,-97.15773,Texas,Cameron,53,69.8,Sering meleset
+26.073536,-80.33845,Florida,Broward,61,100.0,Hampir selalu tepat
+26.132677,-80.169817,Florida,Broward,61,90.2,Hampir selalu tepat
+26.22624,-98.291147,Texas,Hidalgo,61,93.4,Hampir selalu tepat
+26.249231,-80.162789,Florida,Broward,61,96.7,Hampir selalu tepat
+26.288486,-98.152059,Texas,Hidalgo,54,92.6,Hampir selalu tepat
+26.291088,-80.096353,Florida,Broward,61,96.7,Hampir selalu tepat
+26.294167,-80.176389,Florida,Broward,61,100.0,Hampir selalu tepat
+26.457068,-80.092872,Florida,Palm Beach,61,98.4,Hampir selalu tepat
+26.602016,-81.877908,Florida,Lee,61,88.5,Sering tepat
+26.68737,-80.220311,Florida,Palm Beach,61,91.8,Hampir selalu tepat
+26.724168,-80.663341,Florida,Palm Beach,59,94.9,Hampir selalu tepat
+27.172458,-80.240689,Florida,Martin,59,84.7,Sering tepat
+27.290427,-82.507108,Florida,Sarasota,61,95.1,Hampir selalu tepat
+27.599587,-99.53341,Texas,Webb,59,69.5,Sering meleset
+27.75704,-82.6618,Florida,Pinellas,61,90.2,Hampir selalu tepat
+27.791304,-82.739593,Florida,Pinellas,61,91.8,Hampir selalu tepat
+27.804489,-97.431528,Texas,Nueces,61,80.3,Sering tepat
+27.811833,-97.465706,Texas,Nueces,59,89.8,Sering tepat
+27.95555,-82.46958,Florida,Hillsborough,59,91.5,Hampir selalu tepat
+27.965744,-82.230596,Florida,Hillsborough,61,93.4,Hampir selalu tepat
+27.971283,-82.73666,Florida,Pinellas,56,92.9,Hampir selalu tepat
+28.053611,-80.628611,Florida,Brevard,61,90.2,Hampir selalu tepat
+28.090074,-82.700636,Florida,Pinellas,61,95.1,Hampir selalu tepat
+28.347509,-81.636464,Florida,Osceola,61,90.2,Hampir selalu tepat
+28.446308,-81.417439,Florida,Orange,58,93.1,Hampir selalu tepat
+28.5346,-81.384411,Florida,Orange,61,98.4,Hampir selalu tepat
+28.595026,-81.363414,Florida,Orange,61,93.4,Hampir selalu tepat
+28.704629,-100.451154,Texas,Maverick,60,78.3,Sering tepat
+28.746111,-81.310556,Florida,Seminole,59,94.9,Hampir selalu tepat
+28.964381,-95.354971,Texas,Brazoria,10,100.0,Hampir selalu tepat
+29.162892,-98.589146,Texas,Atascosa,60,95.0,Hampir selalu tepat
+29.206667,-81.0525,Florida,Volusia,53,88.7,Sering tepat
+29.25447,-94.861278,Texas,Galveston,61,95.1,Hampir selalu tepat
+29.275371,-98.3117,Texas,Bexar,52,92.3,Hampir selalu tepat
+29.30265,-103.17781,Texas,Brewster,54,94.4,Hampir selalu tepat
+29.423938,-98.580505,Texas,Bexar,60,86.7,Sering tepat
+29.515061,-98.620211,Texas,Bexar,59,88.1,Sering tepat
+29.529433,-98.391385,Texas,Bexar,61,91.8,Hampir selalu tepat
+29.566112,-82.26608,Florida,Alachua,61,90.2,Hampir selalu tepat
+29.583068,-95.015554,Texas,Harris,61,96.7,Hampir selalu tepat
+29.635135,-98.417659,Texas,Bexar,61,91.8,Hampir selalu tepat
+29.670552,-95.129933,Texas,Harris,61,95.1,Hampir selalu tepat
+29.679301,-90.779731,Louisiana,Terrebonne,20,95.0,Hampir selalu tepat
+29.69566,-95.49924,Texas,Harris,58,89.7,Sering tepat
+29.723333,-95.635941,Texas,Harris,36,91.7,Hampir selalu tepat
+29.733737,-95.257605,Texas,Harris,61,80.3,Sering tepat
+29.763567,-95.272233,Texas,Harris,55,90.9,Hampir selalu tepat
+29.768033,-95.220574,Texas,Harris,56,85.7,Sering tepat
+29.769442,-95.318978,Texas,Harris,54,85.2,Sering tepat
+29.770692,-95.031237,Texas,Harris,61,88.5,Sering tepat
+29.814387,-95.387817,Texas,Harris,61,88.5,Sering tepat
+29.828516,-95.283956,Texas,Harris,16,62.5,Sering meleset
+29.863962,-94.317802,Texas,Jefferson,56,94.6,Hampir selalu tepat
+29.900314,-90.109836,Louisiana,Jefferson,61,96.7,Hampir selalu tepat
+29.90103,-95.326147,Texas,Harris,31,83.9,Sering tepat
+29.922894,-93.909018,Texas,Jefferson,61,91.8,Hampir selalu tepat
+29.943164,-89.97625,Louisiana,St. Bernard,61,93.4,Hampir selalu tepat
+29.996013,-90.11819,Louisiana,Orleans,61,95.1,Hampir selalu tepat
+30.041238,-90.272826,Louisiana,Jefferson,61,91.8,Hampir selalu tepat
+30.135797,-81.633981,Florida,Duval,61,91.8,Hampir selalu tepat
+30.194167,-93.866944,Texas,Orange,56,91.1,Hampir selalu tepat
+30.203984,-91.125925,Louisiana,Iberville,11,63.6,Sering meleset
+30.22611,-92.042908,Louisiana,Lafayette,20,85.0,Sering tepat
+30.227798,-93.579965,Louisiana,Calcasieu,51,88.2,Sering tepat
+30.262347,-93.284906,Louisiana,Calcasieu,61,83.6,Sering tepat
+30.262778,-81.606833,Florida,Duval,61,90.2,Hampir selalu tepat
+30.263207,-97.712885,Texas,Travis,61,83.6,Sering tepat
+30.300833,-89.395916,Mississippi,Hancock,61,91.8,Hampir selalu tepat
+30.350325,-95.425137,Texas,Montgomery,50,78.0,Sering tepat
+30.35384,-97.691587,Texas,Travis,61,91.8,Hampir selalu tepat
+30.354722,-81.547778,Florida,Duval,61,96.7,Hampir selalu tepat
+30.354934,-97.761737,Texas,Travis,59,83.1,Sering tepat
+30.356339,-81.635396,Florida,Duval,61,91.8,Hampir selalu tepat
+30.36805,-87.270967,Florida,Escambia,61,95.1,Hampir selalu tepat
+30.378287,-88.53393,Mississippi,Jackson,61,91.8,Hampir selalu tepat
+30.390369,-89.049778,Mississippi,Harrison,61,91.8,Hampir selalu tepat
+30.43973,-84.346302,Florida,Leon,19,73.7,Sering meleset
+30.461981,-91.179219,Louisiana,East Baton Rouge,61,90.2,Hampir selalu tepat
+30.483166,-97.872324,Texas,Travis,60,98.3,Hampir selalu tepat
+30.497478,-87.880258,Alabama,Baldwin,53,92.5,Hampir selalu tepat
+30.500642,-91.213556,Louisiana,West Baton Rouge,61,90.2,Hampir selalu tepat
+30.503287,-90.377212,Louisiana,Tangipahoa,20,90.0,Hampir selalu tepat
+30.525367,-87.20355,Florida,Escambia,37,94.6,Hampir selalu tepat
+30.628336,-96.362821,Texas,Brazos,58,86.2,Sering tepat
+30.770181,-88.087761,Alabama,Mobile,61,90.2,Hampir selalu tepat
+30.8486,-83.2933,Georgia,Lowndes,61,77.0,Sering tepat
+31.122413,-97.431055,Texas,Bell,61,93.4,Hampir selalu tepat
+31.169805,-81.495035,Georgia,Glynn,56,89.3,Sering tepat
+31.177824,-92.410746,Louisiana,Rapides,20,80.0,Sering tepat
+31.291293,-110.951513,Country Of Mexico,SONORA,61,88.5,Sering tepat
+31.32389,-89.2922,Mississippi,Forrest,61,80.3,Sering tepat
+31.337204,-110.936718,Arizona,Santa Cruz,61,93.4,Hampir selalu tepat
+31.513097,-82.749971,Georgia,Coffee,61,77.0,Sering tepat
+31.5776,-84.0998,Georgia,Dougherty,58,82.8,Sering tepat
+31.667549,-106.287972,Texas,El Paso,61,82.0,Sering tepat
+31.746748,-106.402788,Texas,El Paso,60,83.3,Sering tepat
+31.765684,-106.455227,Texas,El Paso,37,91.9,Hampir selalu tepat
+31.787885,-106.683324,New Mexico,Dona Ana,58,89.7,Sering tepat
+31.796218,-106.584434,New Mexico,Dona Ana,61,72.1,Sering meleset
+31.870261,-102.334748,Texas,Ector,55,87.3,Sering tepat
+31.893941,-106.425837,Texas,El Paso,60,93.3,Hampir selalu tepat
+32.003712,-106.599715,New Mexico,Dona Ana,61,78.7,Sering tepat
+32.031946,-96.399147,Texas,Navarro,61,93.4,Hampir selalu tepat
+32.090779,-81.130222,Georgia,Chatham,61,80.3,Sering tepat
+32.194671,-111.033167,Arizona,Pima,61,98.4,Hampir selalu tepat
+32.29515,-110.9823,Arizona,Pima,60,96.7,Hampir selalu tepat
+32.322037,-106.768337,New Mexico,Dona Ana,56,100.0,Hampir selalu tepat
+32.322661,-111.038389,Arizona,Pima,57,98.2,Hampir selalu tepat
+32.329111,-90.182722,Mississippi,Hinds,61,85.2,Sering tepat
+32.346722,-90.225667,Mississippi,Hinds,61,83.6,Sering tepat
+32.362606,-88.277992,Alabama,Sumter,61,83.6,Sering tepat
+32.412811,-86.263394,Alabama,Montgomery,61,91.8,Hampir selalu tepat
+32.4274,-84.9457,Georgia,Muscogee,58,87.9,Sering tepat
+32.437028,-84.999653,Alabama,Russell,19,78.9,Sering tepat
+32.472659,-93.777984,Louisiana,Caddo,20,80.0,Sering tepat
+32.509959,-92.046196,Louisiana,Ouachita,60,71.7,Sering meleset
+32.521272,-84.944635,Georgia,Muscogee,17,88.2,Sering tepat
+32.552824,-117.047345,California,San Diego,61,80.3,Sering tepat
+32.564967,-96.317683,Texas,Kaufman,61,100.0,Hampir selalu tepat
+32.578165,-116.921374,California,San Diego,61,90.2,Hampir selalu tepat
+32.6056,-83.5978,Georgia,Houston,61,95.1,Hampir selalu tepat
+32.631242,-117.059088,California,San Diego,61,98.4,Hampir selalu tepat
+32.6509,-116.365,California,San Diego,61,93.4,Hampir selalu tepat
+32.664758,-97.337905,Texas,Tarrant,61,91.8,Hampir selalu tepat
+32.669005,-94.167468,Texas,Harrison,61,80.3,Sering tepat
+32.67618,-115.48307,California,Imperial,57,82.5,Sering tepat
+32.690278,-114.61444,Arizona,Yuma,61,82.0,Sering tepat
+32.710177,-117.142665,California,San Diego,61,95.1,Hampir selalu tepat
+32.726656,-103.122917,New Mexico,Lea,52,88.5,Sering tepat
+32.759148,-97.342323,Texas,Tarrant,61,91.8,Hampir selalu tepat
+32.774258,-96.797678,Texas,Dallas,61,85.2,Sering tepat
+32.777465,-83.640996,Georgia,Bibb,61,91.8,Hampir selalu tepat
+32.789565,-116.944308,California,San Diego,61,98.4,Hampir selalu tepat
+32.79222,-115.56306,California,Imperial,61,85.2,Sering tepat
+32.805264,-83.543493,Georgia,Bibb,17,64.7,Sering meleset
+32.805816,-97.356526,Texas,Tarrant,60,90.0,Hampir selalu tepat
+32.842318,-116.768293,California,San Diego,61,86.9,Sering tepat
+32.845709,-117.123964,California,San Diego,61,88.5,Sering tepat
+32.84755,-79.96516,South Carolina,Charleston,61,83.6,Sering tepat
+32.877583,-111.752222,Arizona,Pinal,52,73.1,Sering meleset
+32.884761,-112.03705,Arizona,Pinal,61,82.0,Sering tepat
+32.941023,-79.657187,South Carolina,Charleston,61,88.5,Sering tepat
+32.967359,-82.806871,Georgia,Washington,58,84.5,Sering tepat
+32.97833,-115.53917,California,Imperial,59,83.1,Sering tepat
+32.985428,-117.082198,California,San Diego,61,88.5,Sering tepat
+33.095379,-87.481507,Alabama,Tuscaloosa,56,85.7,Sering tepat
+33.139471,-91.939208,Arkansas,Ashley,20,85.0,Sering tepat
+33.217046,-117.396249,California,San Diego,61,85.2,Sering tepat
+33.219074,-97.196296,Texas,Denton,61,91.8,Hampir selalu tepat
+33.220563,-92.672263,Arkansas,Union,20,80.0,Sering tepat
+33.284928,-85.803608,Alabama,Clay,56,78.6,Sering tepat
+33.331111,-87.003611,Alabama,Jefferson,61,91.8,Hampir selalu tepat
+33.362593,-117.09023,California,San Diego,61,93.4,Hampir selalu tepat
+33.40314,-112.07526,Arizona,Maricopa,19,89.5,Sering tepat
+33.41018,-111.86536,Arizona,Maricopa,61,82.0,Sering tepat
+33.41046,-112.00264,Arizona,Maricopa,61,85.2,Sering tepat
+33.41123,-111.93471,Arizona,Maricopa,61,80.3,Sering tepat
+33.421194,-111.503222,Arizona,Pinal,61,95.1,Hampir selalu tepat
+33.4265,-112.11821,Arizona,Maricopa,51,100.0,Hampir selalu tepat
+33.426663,-112.118716,Arizona,Maricopa,7,71.4,Sering meleset
+33.4339,-82.0224,Georgia,Richmond,61,91.8,Hampir selalu tepat
+33.436223,-94.077756,Texas,Bowie,61,75.4,Sering tepat
+33.447867,-117.088649,California,Riverside,45,100.0,Hampir selalu tepat
+33.48378,-112.14256,Arizona,Maricopa,60,90.0,Hampir selalu tepat
+33.488131,-111.855443,Arizona,Maricopa,10,100.0,Hampir selalu tepat
+33.499722,-86.924167,Alabama,Jefferson,61,86.9,Sering tepat
+33.503833,-112.095767,Arizona,Maricopa,61,91.8,Hampir selalu tepat
+33.521427,-86.844112,Alabama,Jefferson,20,80.0,Sering tepat
+33.545278,-86.549167,Alabama,Jefferson,61,91.8,Hampir selalu tepat
+33.553056,-86.815,Alabama,Jefferson,61,93.4,Hampir selalu tepat
+33.56031,-112.06619,Arizona,Maricopa,61,85.2,Sering tepat
+33.57453,-112.19193,Arizona,Maricopa,61,88.5,Sering tepat
+33.578333,-86.773889,Alabama,Jefferson,61,86.9,Sering tepat
+33.585565,-101.786968,Texas,Lubbock,40,100.0,Hampir selalu tepat
+33.610845,-84.390717,Georgia,Clayton,21,76.2,Sering tepat
+33.6878,-84.2905,Georgia,DeKalb,61,75.4,Sering tepat
+33.71969,-116.1897,California,Riverside,45,84.4,Sering tepat
+33.72537,-116.206842,California,Riverside,59,78.0,Sering tepat
+33.739963,-81.853635,South Carolina,Edgefield,55,80.0,Sering tepat
+33.750838,-90.734175,Mississippi,Bolivar,61,86.9,Sering tepat
+33.7784,-84.3914,Georgia,Fulton,18,94.4,Hampir selalu tepat
+33.793713,-118.171019,California,Los Angeles,58,87.9,Sering tepat
+33.802241,-84.435618,Georgia,Fulton,20,90.0,Hampir selalu tepat
+33.83062,-117.93845,California,Orange,61,86.9,Sering tepat
+33.85275,-116.54101,California,Riverside,20,95.0,Hampir selalu tepat
+33.859662,-118.200707,California,Los Angeles,56,94.6,Hampir selalu tepat
+33.901389,-118.205,California,Los Angeles,61,91.8,Hampir selalu tepat
+33.918137,-83.344385,Georgia,Clarke,61,82.0,Sering tepat
+33.944713,-116.830074,California,Riverside,52,86.5,Sering tepat
+33.9632,-84.0691,Georgia,Gwinnett,50,70.0,Sering meleset
+33.98821,-85.992556,Alabama,Etowah,61,90.2,Hampir selalu tepat
+33.99636,-117.4924,California,Riverside,61,90.2,Hampir selalu tepat
+33.99958,-117.41601,California,Riverside,60,91.7,Hampir selalu tepat
+34.01029,-118.0685,California,Los Angeles,20,75.0,Sering tepat
+34.030833,-117.61722,California,San Bernardino,60,91.7,Hampir selalu tepat
+34.06659,-118.22688,California,Los Angeles,61,78.7,Sering tepat
+34.075687,-81.124988,South Carolina,Richland,61,83.6,Sering tepat
+34.093959,-80.962304,South Carolina,Richland,61,90.2,Hampir selalu tepat
+34.10002,-117.49201,California,San Bernardino,18,83.3,Sering tepat
+34.106678,-117.274063,California,San Bernardino,18,72.2,Sering meleset
+34.1326,-118.1272,California,Los Angeles,19,68.4,Sering meleset
+34.19925,-118.53276,California,Los Angeles,11,72.7,Sering meleset
+34.210169,-118.870509,California,Ventura,58,98.3,Hampir selalu tepat
+34.214263,-79.767347,South Carolina,Florence,61,86.9,Sering tepat
+34.2439,-113.5586,Arizona,La Paz,61,98.4,Hampir selalu tepat
+34.244189,-97.462931,Oklahoma,Carter,61,93.4,Hampir selalu tepat
+34.25239,-119.143182,California,Ventura,61,86.9,Sering tepat
+34.26464,-116.86147,California,San Bernardino,56,64.3,Sering meleset
+34.276316,-118.683685,California,Ventura,61,93.4,Hampir selalu tepat
+34.288567,-85.969858,Alabama,DeKalb,58,91.4,Hampir selalu tepat
+34.2993,-83.8134,Georgia,Hall,57,77.2,Sering tepat
+34.364167,-77.838611,North Carolina,New Hanover,61,70.5,Sering meleset
+34.39424,-119.514721,California,Santa Barbara,61,96.7,Hampir selalu tepat
+34.404281,-118.80998,California,Ventura,57,96.5,Hampir selalu tepat
+34.427775,-119.691218,California,Santa Barbara,61,93.4,Hampir selalu tepat
+34.44551,-119.8284,California,Santa Barbara,61,95.1,Hampir selalu tepat
+34.44806,-119.2313,California,Ventura,61,96.7,Hampir selalu tepat
+34.469441,-93.000178,Arkansas,Garland,20,80.0,Sering tepat
+34.510961,-117.32554,California,San Bernardino,61,67.2,Sering meleset
+34.518515,-91.55896,Arkansas,Arkansas,19,84.2,Sering tepat
+34.530717,-86.967536,Alabama,Morgan,61,86.9,Sering tepat
+34.583699,-94.226234,Arkansas,Polk,20,90.0,Hampir selalu tepat
+34.605819,-120.075069,California,Santa Barbara,50,96.0,Hampir selalu tepat
+34.615367,-80.198787,South Carolina,Chesterfield,61,85.2,Sering tepat
+34.63298,-98.42879,Oklahoma,Comanche,55,90.9,Hampir selalu tepat
+34.63782,-120.4575,California,Santa Barbara,34,100.0,Hampir selalu tepat
+34.681343,-92.328697,Arkansas,Pulaski,20,85.0,Sering tepat
+34.68547,-86.58816,Alabama,Madison,61,83.6,Sering tepat
+34.725389,-118.178601,California,Los Angeles,53,94.3,Hampir selalu tepat
+34.751848,-82.256701,South Carolina,Greenville,20,75.0,Sering tepat
+34.756189,-92.281296,Arkansas,Pulaski,61,72.1,Sering meleset
+34.82056,-89.98778,Mississippi,DeSoto,61,90.2,Hampir selalu tepat
+34.843895,-82.414585,South Carolina,Greenville,61,90.2,Hampir selalu tepat
+34.885608,-95.78441,Oklahoma,Pittsburg,61,88.5,Sering tepat
+34.890667,-120.432844,California,Santa Barbara,52,100.0,Hampir selalu tepat
+34.9127,-80.8745,South Carolina,York,60,81.7,Sering tepat
+34.955566,-81.924797,South Carolina,Spartanburg,61,88.5,Sering tepat
+34.9784,-85.2943,Georgia,Walker,58,77.6,Sering tepat
+35.01708,-106.65739,New Mexico,Bernalillo,61,77.0,Sering tepat
+35.02083,-120.56388,California,San Luis Obispo,61,100.0,Hampir selalu tepat
+35.041416,-78.953112,North Carolina,Cumberland,61,83.6,Sering tepat
+35.04673,-120.58777,California,San Luis Obispo,61,100.0,Hampir selalu tepat
+35.04944,-118.18893,California,Kern,43,100.0,Hampir selalu tepat
+35.050918,-85.293019,Tennessee,Hamilton,20,70.0,Sering meleset
+35.063569,-106.647503,New Mexico,Bernalillo,61,82.0,Sering tepat
+35.116878,-87.419725,Tennessee,Lawrence,61,88.5,Sering tepat
+35.1343,-106.5852,New Mexico,Bernalillo,61,91.8,Hampir selalu tepat
+35.1443,-106.60468,New Mexico,Bernalillo,61,93.4,Hampir selalu tepat
+35.151194,-90.041559,Tennessee,Shelby,18,94.4,Hampir selalu tepat
+35.151699,-89.850249,Tennessee,Shelby,61,90.2,Hampir selalu tepat
+35.16126,-89.87065,Tennessee,Shelby,20,95.0,Hampir selalu tepat
+35.1852,-106.50815,New Mexico,Bernalillo,61,100.0,Hampir selalu tepat
+35.19324,-106.613815,New Mexico,Bernalillo,61,77.0,Sering tepat
+35.197288,-90.193141,Arkansas,Crittenden,20,90.0,Hampir selalu tepat
+35.213171,-80.874084,North Carolina,Mecklenburg,59,96.6,Hampir selalu tepat
+35.236745,-101.787378,Texas,Potter,57,94.7,Hampir selalu tepat
+35.2401,-80.785683,North Carolina,Mecklenburg,61,88.5,Sering tepat
+35.259502,-120.64472,California,San Luis Obispo,61,100.0,Hampir selalu tepat
+35.263165,-79.836636,North Carolina,Montgomery,61,88.5,Sering tepat
+35.281791,-80.851473,North Carolina,Mecklenburg,58,87.9,Sering tepat
+35.320105,-97.484099,Oklahoma,Cleveland,61,93.4,Hampir selalu tepat
+35.324636,-118.997627,California,Kern,20,90.0,Hampir selalu tepat
+35.356615,-119.062613,California,Kern,54,92.6,Hampir selalu tepat
+35.385574,-119.015009,California,Kern,61,93.4,Hampir selalu tepat
+35.40814,-94.524413,Oklahoma,Sequoyah,20,80.0,Sering tepat
+35.434767,-83.442133,North Carolina,Swain,61,80.3,Sering tepat
+35.450115,-84.596195,Tennessee,McMinn,61,88.5,Sering tepat
+35.47292,-97.52709,Oklahoma,Oklahoma,10,90.0,Hampir selalu tepat
+35.49453,-120.66617,California,San Luis Obispo,61,88.5,Sering tepat
+35.498711,-83.310242,North Carolina,Swain,48,95.8,Hampir selalu tepat
+35.50307,-97.577981,Oklahoma,Oklahoma,61,88.5,Sering tepat
+35.540017,-113.410782,Arizona,Mohave,5,100.0,Hampir selalu tepat
+35.551868,-80.395039,North Carolina,Rowan,60,86.7,Sering tepat
+35.59095,-78.4622,North Carolina,Johnston,61,91.8,Hampir selalu tepat
+35.6062,-82.5844,North Carolina,Buncombe,61,85.2,Sering tepat
+35.614131,-97.475083,Oklahoma,Oklahoma,58,98.3,Hampir selalu tepat
+35.61975,-106.07968,New Mexico,Santa Fe,49,93.9,Hampir selalu tepat
+35.63348,-83.941606,Tennessee,Blount,18,77.8,Sering tepat
+35.637283,-91.188906,Arkansas,Jackson,20,90.0,Hampir selalu tepat
+35.641276,-77.360126,North Carolina,Pitt,61,91.8,Hampir selalu tepat
+35.642943,-117.715066,California,Kern,56,100.0,Hampir selalu tepat
+35.65188,-87.0096,Tennessee,Maury,61,88.5,Sering tepat
+35.705319,-88.81964,Tennessee,Madison,61,80.3,Sering tepat
+35.721095,-84.343035,Tennessee,Loudon,61,93.4,Hampir selalu tepat
+35.728889,-81.365556,North Carolina,Catawba,61,73.8,Sering meleset
+35.750735,-94.669697,Oklahoma,Adair,52,80.8,Sering tepat
+35.768847,-83.942152,Tennessee,Blount,61,93.4,Hampir selalu tepat
+35.785665,-115.357087,Nevada,Clark,61,100.0,Hampir selalu tepat
+35.8145,-80.2627,North Carolina,Davidson,58,77.6,Sering tepat
+35.856111,-78.574167,North Carolina,Wake,61,85.2,Sering tepat
+35.8652,-78.8197,North Carolina,Wake,61,88.5,Sering tepat
+35.880404,-109.438003,Arizona,Apache,12,100.0,Hampir selalu tepat
+35.912487,-82.062082,North Carolina,Mitchell,58,87.9,Sering tepat
+35.939078,-84.542802,Tennessee,Roane,61,93.4,Hampir selalu tepat
+35.953708,-96.004975,Oklahoma,Tulsa,61,96.7,Hampir selalu tepat
+35.969848,-114.835007,Nevada,Clark,61,100.0,Hampir selalu tepat
+35.978074,-83.950666,Tennessee,Knox,61,90.2,Hampir selalu tepat
+35.980675,-83.925773,Tennessee,Knox,61,93.4,Hampir selalu tepat
+35.987908,-115.148885,Nevada,Clark,61,98.4,Hampir selalu tepat
+36.004733,-115.268517,Nevada,Clark,61,95.1,Hampir selalu tepat
+36.019186,-83.87381,Tennessee,Knox,61,91.8,Hampir selalu tepat
+36.026612,-80.341962,North Carolina,Forsyth,61,98.4,Hampir selalu tepat
+36.032955,-78.904037,North Carolina,Durham,61,88.5,Sering tepat
+36.048705,-115.052942,Nevada,Clark,61,96.7,Hampir selalu tepat
+36.05266,-89.382157,Tennessee,Dyer,61,88.5,Sering tepat
+36.102244,-119.56565,California,Kings,52,88.5,Sering tepat
+36.106389,-115.253333,Nevada,Clark,61,91.8,Hampir selalu tepat
+36.109006,-79.802314,North Carolina,Guilford,61,86.9,Sering tepat
+36.11094,-80.224501,North Carolina,Forsyth,61,96.7,Hampir selalu tepat
+36.139707,-115.175654,Nevada,Clark,61,85.2,Sering tepat
+36.141875,-115.078742,Nevada,Clark,61,88.5,Sering tepat
+36.1424,-86.7341,Tennessee,Davidson,61,86.9,Sering tepat
+36.158414,-98.931973,Oklahoma,Dewey,61,93.4,Hampir selalu tepat
+36.163962,-115.11393,Nevada,Clark,61,93.4,Hampir selalu tepat
+36.16976,-115.263038,Nevada,Clark,61,96.7,Hampir selalu tepat
+36.173415,-115.332728,Nevada,Clark,61,95.1,Hampir selalu tepat
+36.176382,-86.7389,Tennessee,Davidson,61,83.6,Sering tepat
+36.1797,-94.116827,Arkansas,Washington,20,95.0,Hampir selalu tepat
+36.185702,-85.492107,Tennessee,Putnam,61,90.2,Hampir selalu tepat
+36.204902,-95.976537,Oklahoma,Tulsa,55,87.3,Sering tepat
+36.209286,-121.126371,California,Monterey,60,100.0,Hampir selalu tepat
+36.214465,-115.091437,Nevada,Clark,61,86.9,Sering tepat
+36.270592,-115.238282,Nevada,Clark,61,93.4,Hampir selalu tepat
+36.29756,-86.653137,Tennessee,Sumner,58,89.7,Sering tepat
+36.30815,-119.3129,California,Tulare,61,95.1,Hampir selalu tepat
+36.31567,-119.643447,California,Kings,61,88.5,Sering tepat
+36.383359,-105.5839,New Mexico,Taos,56,100.0,Hampir selalu tepat
+36.48187,-121.73333,California,Monterey,60,100.0,Hampir selalu tepat
+36.487823,-117.871036,California,Inyo,61,100.0,Hampir selalu tepat
+36.48947,-118.82915,California,Tulare,49,93.9,Hampir selalu tepat
+36.511708,-77.655389,North Carolina,Northampton,61,95.1,Hampir selalu tepat
+36.538761,-82.521599,Tennessee,Sullivan,57,94.7,Hampir selalu tepat
+36.595556,-118.049167,California,Inyo,61,100.0,Hampir selalu tepat
+36.608,-82.1641,Virginia,Bristol City,12,83.3,Sering tepat
+36.60843,-83.73694,Kentucky,Bell,58,82.8,Sering tepat
+36.611411,-87.384666,Tennessee,Montgomery,61,86.9,Sering tepat
+36.634225,-120.382331,California,Fresno,55,83.6,Sering tepat
+36.694261,-121.623271,California,Monterey,61,96.7,Hampir selalu tepat
+36.697186,-97.08135,Oklahoma,Kay,61,93.4,Hampir selalu tepat
+36.710833,-119.7775,California,Fresno,54,96.3,Hampir selalu tepat
+36.72639,-119.733,California,Fresno,61,98.4,Hampir selalu tepat
+36.78538,-119.77321,California,Fresno,61,95.1,Hampir selalu tepat
+36.815897,-114.050347,Nevada,Clark,61,100.0,Hampir selalu tepat
+36.819449,-119.716433,California,Fresno,56,87.5,Sering tepat
+36.841883,-76.181233,Virginia,Virginia Beach City,61,91.8,Hampir selalu tepat
+36.843425,-121.3621,California,San Benito,57,100.0,Hampir selalu tepat
+36.85555,-76.30135,Virginia,Norfolk City,61,98.4,Hampir selalu tepat
+36.908115,-95.88235,Oklahoma,Washington,40,92.5,Hampir selalu tepat
+36.91171,-87.323337,Kentucky,Christian,61,90.2,Hampir selalu tepat
+36.922222,-94.838889,Oklahoma,Ottawa,57,89.5,Sering tepat
+36.953256,-120.034203,California,Madera,61,91.8,Hampir selalu tepat
+36.98332,-121.98822,California,Santa Cruz,61,93.4,Hampir selalu tepat
+36.985119,-119.658339,California,Fresno,56,85.7,Sering tepat
+36.985702,-94.83931,Oklahoma,Ottawa,61,86.9,Sering tepat
+37.04926,-86.21487,Kentucky,Warren,61,91.8,Hampir selalu tepat
+37.057818,-87.649809,Kentucky,Christian,11,90.9,Hampir selalu tepat
+37.06315,-122.083092,California,Santa Cruz,39,79.5,Sering tepat
+37.08727,-88.60801,Kentucky,McCracken,61,93.4,Hampir selalu tepat
+37.09798,-84.61152,Kentucky,Pulaski,61,85.2,Sering tepat
+37.103733,-76.387017,Virginia,Hampton City,59,98.3,Hampir selalu tepat
+37.155494,-118.293547,California,Inyo,61,100.0,Hampir selalu tepat
+37.179125,-113.305096,Utah,Washington,61,95.1,Hampir selalu tepat
+37.256137,-93.299894,Missouri,Greene,61,86.9,Sering tepat
+37.26842,-107.009659,Colorado,Archuleta,61,100.0,Hampir selalu tepat
+37.28329,-83.20932,Kentucky,Perry,61,95.1,Hampir selalu tepat
+37.28342,-79.88452,Virginia,Roanoke,61,86.9,Sering tepat
+37.289732,-120.429718,California,Merced,55,96.4,Hampir selalu tepat
+37.297883,-80.081017,Virginia,Salem City,15,93.3,Hampir selalu tepat
+37.30832,-120.480456,California,Merced,59,89.8,Sering tepat
+37.332706,-79.215011,Virginia,Lynchburg City,13,100.0,Hampir selalu tepat
+37.34438,-77.25925,Virginia,Charles,61,90.2,Hampir selalu tepat
+37.35748,-77.59355,Virginia,Chesterfield,61,91.8,Hampir selalu tepat
+37.360684,-118.330783,California,Inyo,56,100.0,Hampir selalu tepat
+37.362137,-118.417478,California,Inyo,61,83.6,Sering tepat
+37.469391,-105.878691,Colorado,Alamosa,61,90.2,Hampir selalu tepat
+37.47689,-97.366399,Kansas,Sumner,61,88.5,Sering tepat
+37.4826,-82.53532,Kentucky,Pike,61,96.7,Hampir selalu tepat
+37.488317,-120.836008,California,Stanislaus,61,93.4,Hampir selalu tepat
+37.55652,-77.40027,Virginia,Henrico,61,91.8,Hampir selalu tepat
+37.59088,-77.46925,Virginia,Richmond City,61,91.8,Hampir selalu tepat
+37.642165,-120.994212,California,Stanislaus,57,96.5,Hampir selalu tepat
+37.64571,-118.96652,California,Mono,20,90.0,Hampir selalu tepat
+37.67132,-77.5664,Virginia,Henrico,61,93.4,Hampir selalu tepat
+37.67696,-95.47594,Kansas,Neosho,61,93.4,Hampir selalu tepat
+37.70097,-94.03474,Missouri,Cedar,60,95.0,Hampir selalu tepat
+37.702066,-97.314847,Kansas,Sedgwick,61,85.2,Sering tepat
+37.714513,-85.878227,Kentucky,Hardin,59,93.2,Hampir selalu tepat
+37.74743,-113.055525,Utah,Iron,61,98.4,Hampir selalu tepat
+37.771671,-87.055819,Kentucky,Daviess,61,93.4,Hampir selalu tepat
+37.775303,-100.03544,Kansas,Ford,61,96.7,Hampir selalu tepat
+37.793392,-121.247874,California,San Joaquin,61,90.2,Hampir selalu tepat
+37.89147,-84.58825,Kentucky,Jessamine,61,91.8,Hampir selalu tepat
+37.937872,-107.813061,Colorado,San Miguel,61,98.4,Hampir selalu tepat
+37.961578,-121.281414,California,San Joaquin,59,86.4,Sering tepat
+37.962069,-119.120278,California,Mono,54,100.0,Hampir selalu tepat
+37.988682,-87.531381,Indiana,Vanderburgh,61,86.9,Sering tepat
+38.013333,-87.577222,Indiana,Vanderburgh,61,91.8,Hampir selalu tepat
+38.06091,-85.89804,Kentucky,Jefferson,61,91.8,Hampir selalu tepat
+38.06503,-84.49761,Kentucky,Fayette,61,95.1,Hampir selalu tepat
+38.07657,-78.50397,Virginia,Albemarle,61,93.4,Hampir selalu tepat
+38.082155,-88.624943,Illinois,Hamilton,61,83.6,Sering tepat
+38.084688,-102.618641,Colorado,Prowers,61,98.4,Hampir selalu tepat
+38.17013,-86.987233,Indiana,Spencer,61,93.4,Hampir selalu tepat
+38.176278,-89.788459,Illinois,Randolph,61,85.2,Sering tepat
+38.182435,-85.574361,Kentucky,Jefferson,61,91.8,Hampir selalu tepat
+38.1936,-85.7119,Kentucky,Jefferson,61,91.8,Hampir selalu tepat
+38.20185,-120.680277,California,Calaveras,61,86.9,Sering tepat
+38.22876,-85.65452,Kentucky,Jefferson,61,90.2,Hampir selalu tepat
+38.23158,-85.82678,Kentucky,Jefferson,61,93.4,Hampir selalu tepat
+38.23887,-82.9881,Kentucky,Carter,61,96.7,Hampir selalu tepat
+38.276099,-104.597613,Colorado,Pueblo,61,98.4,Hampir selalu tepat
+38.288191,-85.741337,Indiana,Clark,61,88.5,Sering tepat
+38.317813,-85.833322,Indiana,Floyd,58,89.7,Sering tepat
+38.346258,-81.621161,West Virginia,Kanawha,61,86.9,Sering tepat
+38.366183,-81.693717,West Virginia,Kanawha,20,95.0,Hampir selalu tepat
+38.391799,-86.929668,Indiana,Dubois,61,98.4,Hampir selalu tepat
+38.410242,-82.432436,West Virginia,Cabell,61,95.1,Hampir selalu tepat
+38.43829,-105.24504,Colorado,Fremont,61,100.0,Hampir selalu tepat
+38.44853,-90.3986,Missouri,Jefferson,61,93.4,Hampir selalu tepat
+38.45934,-82.64041,Kentucky,Boyd,61,95.1,Hampir selalu tepat
+38.47753,-78.81952,Virginia,Rockingham,61,95.1,Hampir selalu tepat
+38.494475,-121.211131,California,Sacramento,61,78.7,Sering tepat
+38.508075,-82.659241,Ohio,Lawrence,61,90.2,Hampir selalu tepat
+38.5231,-78.43471,Virginia,Madison,55,94.5,Hampir selalu tepat
+38.542551,-90.263711,Missouri,St. Louis City,58,87.9,Sering tepat
+38.566055,-109.53716,Utah,Grand,61,78.7,Sering tepat
+38.56844,-121.49311,California,Sacramento,61,93.4,Hampir selalu tepat
+38.587525,-76.141006,Maryland,Dorchester,55,96.4,Hampir selalu tepat
+38.59246,-82.80677,Ohio,Scioto,61,91.8,Hampir selalu tepat
+38.593322,-121.503795,California,Sacramento,61,98.4,Hampir selalu tepat
+38.612034,-90.160477,Illinois,Saint Clair,61,82.0,Sering tepat
+38.613779,-121.368014,California,Sacramento,61,93.4,Hampir selalu tepat
+38.63114,-90.28115,Missouri,St. Louis City,61,90.2,Hampir selalu tepat
+38.650329,-90.350313,Missouri,Saint Louis,61,88.5,Sering tepat
+38.65392,-75.610605,Delaware,Sussex,61,91.8,Hampir selalu tepat
+38.656429,-90.198348,Missouri,St. Louis City,61,85.2,Sering tepat
+38.656479,-90.189868,Missouri,St. Louis City,61,90.2,Hampir selalu tepat
+38.66121,-121.73269,California,Yolo,61,80.3,Sering tepat
+38.683304,-121.164457,California,Sacramento,61,80.3,Sering tepat
+38.700632,-90.144763,Illinois,Madison,61,91.8,Hampir selalu tepat
+38.704534,-90.139675,Illinois,Madison,61,91.8,Hampir selalu tepat
+38.739213,-108.07307,Colorado,Delta,61,75.4,Sering tepat
+38.74643,-121.26498,California,Placer,61,90.2,Hampir selalu tepat
+38.754599,-82.91701,Ohio,Scioto,61,80.3,Sering tepat
+38.75961,-94.57983,Missouri,Cass,61,96.7,Hampir selalu tepat
+38.76835,-77.18347,Virginia,Fairfax,61,95.1,Hampir selalu tepat
+38.770081,-99.763424,Kansas,Trego,61,98.4,Hampir selalu tepat
+38.77335,-77.10468,Virginia,Fairfax,61,95.1,Hampir selalu tepat
+38.818724,-77.010254,District Of Columbia,District of Columbia,61,98.4,Hampir selalu tepat
+38.838575,-94.746424,Kansas,Johnson,61,96.7,Hampir selalu tepat
+38.848014,-104.828564,Colorado,El Paso,61,100.0,Hampir selalu tepat
+38.8577,-77.05922,Virginia,Arlington,17,100.0,Hampir selalu tepat
+38.860669,-90.105851,Illinois,Madison,61,85.2,Sering tepat
+38.875161,-77.012816,District Of Columbia,District of Columbia,53,98.1,Hampir selalu tepat
+38.89477,-76.953426,District Of Columbia,District of Columbia,61,88.5,Sering tepat
+38.895572,-76.958072,District Of Columbia,District of Columbia,56,96.4,Hampir selalu tepat
+38.897557,-119.732507,Nevada,Douglas,61,83.6,Sering tepat
+38.901362,-90.146308,Illinois,Madison,61,88.5,Sering tepat
+38.921847,-77.013178,District Of Columbia,District of Columbia,61,95.1,Hampir selalu tepat
+38.93568,-121.09959,California,Placer,61,80.3,Sering tepat
+38.940794,-94.578508,Missouri,Jackson,61,96.7,Hampir selalu tepat
+38.985477,-86.990419,Indiana,Greene,61,90.2,Hampir selalu tepat
+38.986681,-75.556818,Delaware,Kent,61,96.7,Hampir selalu tepat
+39.01893,-122.91333,California,Lake,9,100.0,Hampir selalu tepat
+39.021221,-122.281803,California,Colusa,56,89.3,Sering tepat
+39.021881,-84.47445,Kentucky,Campbell,61,90.2,Hampir selalu tepat
+39.024265,-95.711275,Kansas,Shawnee,61,96.7,Hampir selalu tepat
+39.02473,-77.48925,Virginia,Loudoun,31,90.3,Hampir selalu tepat
+39.055277,-76.878333,Maryland,Prince George's,58,96.6,Hampir selalu tepat
+39.063798,-108.561173,Colorado,Mesa,61,70.5,Sering meleset
+39.101439,-90.344494,Illinois,Jersey,61,88.5,Sering tepat
+39.104686,-94.57079,Missouri,Jackson,61,100.0,Hampir selalu tepat
+39.10492,-84.55117,Ohio,Hamilton,61,95.1,Hampir selalu tepat
+39.114313,-77.106876,Maryland,Montgomery,57,94.7,Hampir selalu tepat
+39.117219,-94.635605,Kansas,Wyandotte,61,93.4,Hampir selalu tepat
+39.12886,-84.50404,Ohio,Hamilton,61,96.7,Hampir selalu tepat
+39.138773,-121.618549,California,Sutter,60,86.7,Sering tepat
+39.14313,-76.84611,Maryland,Howard,56,96.4,Hampir selalu tepat
+39.1447,-119.7661,Nevada,Carson City,61,90.2,Hampir selalu tepat
+39.146025,-84.538375,Ohio,Hamilton,61,90.2,Hampir selalu tepat
+39.15047,-123.20655,California,Mendocino,58,86.2,Sering tepat
+39.15564,-75.51821,Delaware,Kent,61,93.4,Hampir selalu tepat
+39.159383,-86.504762,Indiana,Monroe,56,87.5,Sering tepat
+39.18919,-121.99887,California,Colusa,61,86.9,Sering tepat
+39.19296,-106.82323,Colorado,Pitkin,61,96.7,Hampir selalu tepat
+39.19433,-84.478974,Ohio,Hamilton,61,90.2,Hampir selalu tepat
+39.237457,-85.891332,Indiana,Bartholomew,61,83.6,Sering tepat
+39.278117,-80.34225,West Virginia,Harrison,16,93.8,Hampir selalu tepat
+39.2787,-84.36625,Ohio,Hamilton,61,90.2,Hampir selalu tepat
+39.28102,-78.08157,Virginia,Frederick,61,93.4,Hampir selalu tepat
+39.303174,-94.377014,Missouri,Clay,61,95.1,Hampir selalu tepat
+39.305021,-75.797317,Maryland,Kent,57,94.7,Hampir selalu tepat
+39.310833,-76.474444,Maryland,Baltimore,61,90.2,Hampir selalu tepat
+39.323533,-81.552367,West Virginia,Wood,19,84.2,Sering tepat
+39.32783,-120.184592,California,Nevada,60,96.7,Hampir selalu tepat
+39.33746,-76.58905,Maryland,Baltimore (City),58,93.1,Hampir selalu tepat
+39.342801,-101.702996,Kansas,Sherman,61,98.4,Hampir selalu tepat
+39.36326,-74.431,New Jersey,Atlantic,56,92.9,Hampir selalu tepat
+39.39861,-123.35872,California,Mendocino,54,81.5,Sering tepat
+39.399837,-119.739606,Nevada,Washoe,61,98.4,Hampir selalu tepat
+39.410191,-76.296946,Maryland,Harford,40,97.5,Hampir selalu tepat
+39.422273,-75.025204,New Jersey,Cumberland,60,81.7,Sering tepat
+39.43806,-108.02611,Colorado,Garfield,43,100.0,Hampir selalu tepat
+39.442165,-81.908827,Ohio,Athens,61,90.2,Hampir selalu tepat
+39.448105,-77.963845,West Virginia,Berkeley,20,90.0,Hampir selalu tepat
+39.460478,-76.633543,Maryland,Baltimore,57,84.2,Sering tepat
+39.464872,-74.448736,New Jersey,Atlantic,60,93.3,Hampir selalu tepat
+39.472436,-84.394952,Ohio,Butler,59,83.1,Sering tepat
+39.478686,-84.397112,Ohio,Butler,61,78.7,Sering tepat
+39.479822,-84.409617,Ohio,Butler,61,86.9,Sering tepat
+39.481483,-80.134667,West Virginia,Marion,20,95.0,Hampir selalu tepat
+39.485987,-87.401312,Indiana,Vigo,61,80.3,Sering tepat
+39.49072,-84.36374,Ohio,Butler,61,90.2,Hampir selalu tepat
+39.521933,-119.7954,Nevada,Washoe,61,93.4,Hampir selalu tepat
+39.534488,-105.070358,Colorado,Douglas,61,98.4,Hampir selalu tepat
+39.540917,-119.746761,Nevada,Washoe,61,85.2,Sering tepat
+39.551279,-75.732015,Delaware,New Castle,61,96.7,Hampir selalu tepat
+39.564178,-77.720244,Maryland,Washington,57,96.5,Hampir selalu tepat
+39.577647,-75.603659,Delaware,New Castle,61,96.7,Hampir selalu tepat
+39.59575,-110.770111,Utah,Carbon,61,100.0,Hampir selalu tepat
+39.604399,-105.019526,Colorado,Arapahoe,61,95.1,Hampir selalu tepat
+39.621434,-119.71877,Nevada,Washoe,61,93.4,Hampir selalu tepat
+39.649444,-79.920278,West Virginia,Monongalia,20,90.0,Hampir selalu tepat
+39.691872,-75.761766,Delaware,New Castle,61,88.5,Sering tepat
+39.702982,-75.864771,Maryland,Cecil,57,89.5,Sering tepat
+39.70595,-79.012,Maryland,Garrett,56,96.4,Hampir selalu tepat
+39.73217,-105.0153,Colorado,Denver,61,91.8,Hampir selalu tepat
+39.738578,-104.939925,Colorado,Denver,61,96.7,Hampir selalu tepat
+39.739441,-75.557534,Delaware,New Castle,61,96.7,Hampir selalu tepat
+39.741694,-94.858584,Missouri,Buchanan,59,91.5,Hampir selalu tepat
+39.744993,-86.166464,Indiana,Marion,20,90.0,Hampir selalu tepat
+39.751184,-104.987625,Colorado,Denver,59,94.9,Hampir selalu tepat
+39.755969,-84.198674,Ohio,Montgomery,61,96.7,Hampir selalu tepat
+39.761273,-75.492047,Delaware,New Castle,44,93.2,Hampir selalu tepat
+39.76168,-121.84047,California,Butte,59,76.3,Sering tepat
+39.77949,-105.00518,Colorado,Denver,61,96.7,Hampir selalu tepat
+39.7861,-104.9886,Colorado,Denver,57,94.7,Hampir selalu tepat
+39.787933,-86.13088,Indiana,Marion,60,90.0,Hampir selalu tepat
+39.788903,-86.214628,Indiana,Marion,61,80.3,Sering tepat
+39.800339,-75.212119,New Jersey,Gloucester,61,96.7,Hampir selalu tepat
+39.80933,-80.26567,Pennsylvania,Greene,61,90.2,Hampir selalu tepat
+39.810833,-86.114444,Indiana,Marion,61,90.2,Hampir selalu tepat
+39.81336,-120.47069,California,Plumas,61,73.8,Sering meleset
+39.818715,-75.413973,Pennsylvania,Delaware,61,96.7,Hampir selalu tepat
+39.8281,-104.93647,Colorado,Adams,61,95.1,Hampir selalu tepat
+39.831921,-89.644164,Illinois,Sangamon,61,91.8,Hampir selalu tepat
+39.834461,-75.768242,Pennsylvania,Chester,61,91.8,Hampir selalu tepat
+39.835556,-75.3725,Pennsylvania,Delaware,61,95.1,Hampir selalu tepat
+39.83562,-84.720524,Ohio,Preble,42,81.0,Sering tepat
+39.838119,-104.94984,Colorado,Adams,61,96.7,Hampir selalu tepat
+39.866834,-88.925594,Illinois,Macon,61,95.1,Hampir selalu tepat
+39.91251,-83.01159,Ohio,Franklin,61,91.8,Hampir selalu tepat
+39.915961,-80.733858,West Virginia,Marshall,17,88.2,Sering tepat
+39.917663,-79.805499,Pennsylvania,Fayette,61,90.2,Hampir selalu tepat
+39.92002,-77.30968,Pennsylvania,Adams,59,91.5,Hampir selalu tepat
+39.922867,-75.186921,Pennsylvania,Philadelphia,61,98.4,Hampir selalu tepat
+39.923969,-75.122317,New Jersey,Camden,61,96.7,Hampir selalu tepat
+39.928804,-86.078775,Indiana,Hamilton,19,84.2,Sering tepat
+39.92882,-83.80949,Ohio,Clark,61,88.5,Sering tepat
+39.939567,-120.944376,California,Plumas,61,80.3,Sering tepat
+39.960048,-75.142614,Pennsylvania,Philadelphia,61,100.0,Hampir selalu tepat
+39.960884,-85.939546,Indiana,Hamilton,57,89.5,Sering tepat
+39.965278,-76.699444,Pennsylvania,York,61,86.9,Sering tepat
+39.988842,-75.207205,Pennsylvania,Philadelphia,61,95.1,Hampir selalu tepat
+39.989036,-75.050008,New Jersey,Camden,39,79.5,Sering tepat
+39.991389,-75.080833,Pennsylvania,Philadelphia,61,96.7,Hampir selalu tepat
+39.994908,-74.170447,New Jersey,Ocean,61,93.4,Hampir selalu tepat
+40.002707,-82.994424,Ohio,Franklin,48,91.7,Hampir selalu tepat
+40.008889,-75.09778,Pennsylvania,Philadelphia,61,90.2,Hampir selalu tepat
+40.009544,-85.52347,Indiana,Henry,61,95.1,Hampir selalu tepat
+40.012969,-105.267212,Colorado,Boulder,57,96.5,Hampir selalu tepat
+40.043833,-76.1124,Pennsylvania,Lancaster,61,85.2,Sering tepat
+40.046667,-76.283333,Pennsylvania,Lancaster,61,96.7,Hampir selalu tepat
+40.05278,-88.37251,Illinois,Champaign,61,100.0,Hampir selalu tepat
+40.054171,-74.985166,Pennsylvania,Philadelphia,59,91.5,Hampir selalu tepat
+40.0877,-82.959773,Ohio,Franklin,61,91.8,Hampir selalu tepat
+40.11107,-83.065415,Ohio,Franklin,60,91.7,Hampir selalu tepat
+40.112222,-75.309167,Pennsylvania,Montgomery,61,95.1,Hampir selalu tepat
+40.114876,-80.700972,West Virginia,Ohio,20,90.0,Hampir selalu tepat
+40.123886,-88.240553,Illinois,Champaign,61,100.0,Hampir selalu tepat
+40.125703,-85.652184,Indiana,Madison,61,91.8,Hampir selalu tepat
+40.136378,-111.657936,Utah,Utah,61,98.4,Hampir selalu tepat
+40.146667,-79.902222,Pennsylvania,Washington,61,93.4,Hampir selalu tepat
+40.164576,-105.100856,Colorado,Boulder,61,90.2,Hampir selalu tepat
+40.17093,-122.25556,California,Tehama,61,83.6,Sering tepat
+40.203338,-85.387819,Indiana,Delaware,61,93.4,Hampir selalu tepat
+40.209387,-104.82405,Colorado,Weld,61,85.2,Sering tepat
+40.222411,-74.763167,New Jersey,Mercer,60,90.0,Hampir selalu tepat
+40.246528,-77.18675,Pennsylvania,Cumberland,61,93.4,Hampir selalu tepat
+40.246992,-76.846988,Pennsylvania,Dauphin,61,93.4,Hampir selalu tepat
+40.268963,-80.243995,Pennsylvania,Washington,61,95.1,Hampir selalu tepat
+40.272222,-76.681389,Pennsylvania,Dauphin,58,91.4,Hampir selalu tepat
+40.283092,-74.742613,New Jersey,Mercer,57,89.5,Sering tepat
+40.285,-96.824166,Nebraska,Gage,42,92.9,Hampir selalu tepat
+40.294178,-110.009732,Utah,Duchesne,61,96.7,Hampir selalu tepat
+40.294341,-79.885331,Pennsylvania,Allegheny,59,81.4,Sering tepat
+40.304694,-79.505667,Pennsylvania,Westmoreland,60,90.0,Hampir selalu tepat
+40.309722,-78.915,Pennsylvania,Cambria,61,83.6,Sering tepat
+40.323768,-79.868062,Pennsylvania,Allegheny,61,91.8,Hampir selalu tepat
+40.338516,-76.394788,Pennsylvania,Lebanon,61,90.2,Hampir selalu tepat
+40.341023,-80.596635,West Virginia,Brooke,20,85.0,Sering tepat
+40.341389,-111.713611,Utah,Utah,61,91.8,Hampir selalu tepat
+40.3663,-80.6158,Ohio,Jefferson,61,83.6,Sering tepat
+40.375644,-80.169943,Pennsylvania,Allegheny,61,93.4,Hampir selalu tepat
+40.38335,-75.9686,Pennsylvania,Berks,61,91.8,Hampir selalu tepat
+40.394651,-80.611813,West Virginia,Brooke,48,93.8,Hampir selalu tepat
+40.402328,-79.860973,Pennsylvania,Allegheny,59,98.3,Hampir selalu tepat
+40.414877,-104.70693,Colorado,Weld,61,88.5,Sering tepat
+40.427372,-80.592318,West Virginia,Hancock,61,90.2,Hampir selalu tepat
+40.431667,-86.8525,Indiana,Tippecanoe,61,90.2,Hampir selalu tepat
+40.43743,-79.863572,Pennsylvania,Allegheny,61,85.2,Sering tepat
+40.445278,-80.420833,Pennsylvania,Washington,42,97.6,Hampir selalu tepat
+40.462182,-74.429439,New Jersey,Middlesex,60,93.3,Hampir selalu tepat
+40.46471,-109.561472,Utah,Uintah,61,100.0,Hampir selalu tepat
+40.46542,-79.960757,Pennsylvania,Allegheny,61,90.2,Hampir selalu tepat
+40.481347,-86.109688,Indiana,Howard,61,91.8,Hampir selalu tepat
+40.485201,-106.831625,Colorado,Routt,61,100.0,Hampir selalu tepat
+40.496392,-112.036298,Utah,Salt Lake,61,95.1,Hampir selalu tepat
+40.497962,-111.39763,Utah,Wasatch,61,100.0,Hampir selalu tepat
+40.50084,-80.066488,Pennsylvania,Allegheny,61,95.1,Hampir selalu tepat
+40.515109,-104.949932,Colorado,Larimer,60,95.0,Hampir selalu tepat
+40.515262,-74.806671,New Jersey,Hunterdon,61,85.2,Sering tepat
+40.518735,-88.996896,Illinois,McLean,61,91.8,Hampir selalu tepat
+40.535278,-78.370833,Pennsylvania,Blair,61,83.6,Sering tepat
+40.55013,-122.38092,California,Shasta,59,89.8,Sering tepat
+40.56333,-78.919972,Pennsylvania,Indiana,61,95.1,Hampir selalu tepat
+40.571288,-105.079693,Colorado,Larimer,61,88.5,Sering tepat
+40.58027,-74.19832,New York,Richmond,61,93.4,Hampir selalu tepat
+40.598056,-111.894167,Utah,Salt Lake,61,100.0,Hampir selalu tepat
+40.60055,-112.35578,Utah,Tooele,61,91.8,Hampir selalu tepat
+40.603943,-74.276174,New Jersey,Union,61,86.9,Sering tepat
+40.611944,-75.4325,Pennsylvania,Lehigh,61,96.7,Hampir selalu tepat
+40.617488,-79.727664,Pennsylvania,Allegheny,61,90.2,Hampir selalu tepat
+40.628056,-75.341111,Pennsylvania,Northampton,61,91.8,Hampir selalu tepat
+40.63307,-74.13719,New York,Richmond,8,75.0,Sering tepat
+40.64144,-74.208365,New Jersey,Union,55,87.3,Sering tepat
+40.64182,-74.01871,New York,Kings,61,100.0,Hampir selalu tepat
+40.662961,-111.901851,Utah,Salt Lake,61,90.2,Hampir selalu tepat
+40.691857,-80.299211,Pennsylvania,Beaver,2,100.0,Hampir selalu tepat
+40.69454,-73.92769,New York,Kings,55,98.2,Hampir selalu tepat
+40.695078,-92.006318,Iowa,Van Buren,20,80.0,Sering tepat
+40.697007,-89.584737,Illinois,Peoria,56,98.2,Hampir selalu tepat
+40.709762,-112.00876,Utah,Salt Lake,54,92.6,Hampir selalu tepat
+40.71436,-73.99518,New York,New York,61,86.9,Sering tepat
+40.725413,-74.052293,New Jersey,Hudson,61,96.7,Hampir selalu tepat
+40.73,-73.984,New York,New York,16,100.0,Hampir selalu tepat
+40.73614,-73.82153,New York,Queens,61,95.1,Hampir selalu tepat
+40.736389,-111.872222,Utah,Salt Lake,61,95.1,Hampir selalu tepat
+40.739264,-73.817694,New York,Queens,61,93.4,Hampir selalu tepat
+40.74316,-73.58549,New York,Nassau,61,95.1,Hampir selalu tepat
+40.74529,-73.41919,New York,Suffolk,10,100.0,Hampir selalu tepat
+40.747796,-80.316442,Pennsylvania,Beaver,61,86.9,Sering tepat
+40.766528,-111.82835,Utah,Salt Lake,61,96.7,Hampir selalu tepat
+40.770908,-74.036218,New Jersey,Hudson,61,91.8,Hampir selalu tepat
+40.770944,-84.0539,Ohio,Allen,55,81.8,Sering tepat
+40.77678,-124.17949,California,Humboldt,20,45.0,Sering meleset
+40.777145,-111.945849,Utah,Salt Lake,61,95.1,Hampir selalu tepat
+40.78422,-111.931,Utah,Salt Lake,61,96.7,Hampir selalu tepat
+40.786804,-81.394153,Ohio,Stark,61,95.1,Hampir selalu tepat
+40.787628,-74.676301,New Jersey,Morris,17,94.1,Hampir selalu tepat
+40.800717,-81.373,Ohio,Stark,61,93.4,Hampir selalu tepat
+40.807897,-112.087717,Utah,Salt Lake,61,93.4,Hampir selalu tepat
+40.811389,-77.877028,Pennsylvania,Centre,61,93.4,Hampir selalu tepat
+40.812591,-96.683314,Nebraska,Lancaster,20,85.0,Sering tepat
+40.814183,-79.56475,Pennsylvania,Armstrong,61,90.2,Hampir selalu tepat
+40.81551,-73.88553,New York,Bronx,60,90.0,Hampir selalu tepat
+40.816,-73.902,New York,Bronx,61,95.1,Hampir selalu tepat
+40.81976,-73.94825,New York,New York,61,95.1,Hampir selalu tepat
+40.82799,-73.05754,New York,Suffolk,61,88.5,Sering tepat
+40.85355,-73.96618,New Jersey,Bergen,59,98.3,Hampir selalu tepat
+40.8679,-73.87809,New York,Bronx,9,100.0,Hampir selalu tepat
+40.902967,-111.884467,Utah,Davis,61,100.0,Hampir selalu tepat
+40.915555,-98.378888,Nebraska,Hall,54,87.0,Sering tepat
+40.918381,-74.168092,New Jersey,Passaic,60,93.3,Hampir selalu tepat
+40.92458,-75.067815,New Jersey,Warren,59,96.6,Hampir selalu tepat
+40.969112,-95.044951,Iowa,Montgomery,19,78.9,Sering tepat
+41.047117,-123.675233,California,Humboldt,39,71.8,Sering meleset
+41.0604,-81.9239,Ohio,Medina,61,88.5,Sering tepat
+41.063526,-81.468956,Ohio,Summit,61,93.4,Hampir selalu tepat
+41.081864,-85.088313,Indiana,Allen,58,84.5,Sering tepat
+41.08306,-75.32328,Pennsylvania,Monroe,61,95.1,Hampir selalu tepat
+41.106182,-80.640576,Ohio,Mahoning,61,88.5,Sering tepat
+41.133294,-95.956103,Nebraska,Sarpy,61,95.1,Hampir selalu tepat
+41.169646,-85.629292,Indiana,Whitley,61,83.6,Sering tepat
+41.170833,-73.194722,Connecticut,Fairfield,61,98.4,Hampir selalu tepat
+41.182227,-104.778334,Wyoming,Laramie,60,100.0,Hampir selalu tepat
+41.197847,-96.056686,Nebraska,Douglas,61,98.4,Hampir selalu tepat
+41.215014,-80.484779,Pennsylvania,Mercer,61,88.5,Sering tepat
+41.221537,-88.190967,Illinois,Will,61,95.1,Hampir selalu tepat
+41.23172,-80.80116,Ohio,Trumbull,61,91.8,Hampir selalu tepat
+41.247486,-95.973142,Nebraska,Douglas,59,98.3,Hampir selalu tepat
+41.264171,-95.896124,Iowa,Pottawattamie,19,78.9,Sering tepat
+41.266263,-77.231189,Pennsylvania,Lycoming,52,84.6,Sering tepat
+41.3014,-72.902871,Connecticut,New Haven,59,91.5,Hampir selalu tepat
+41.303614,-111.987871,Utah,Weber,61,93.4,Hampir selalu tepat
+41.308825,-105.54913,Wyoming,Albany,58,100.0,Hampir selalu tepat
+41.35362,-72.07882,Connecticut,New London,61,98.4,Hampir selalu tepat
+41.399167,-73.443056,Connecticut,Fairfield,57,89.5,Sering tepat
+41.400968,-91.067957,Iowa,Muscatine,59,98.3,Hampir selalu tepat
+41.4069,-91.0616,Iowa,Muscatine,20,90.0,Hampir selalu tepat
+41.419429,-91.070975,Iowa,Muscatine,20,80.0,Sering tepat
+41.44013,-81.494833,Ohio,Cuyahoga,61,88.5,Sering tepat
+41.442778,-75.623056,Pennsylvania,Lackawanna,61,96.7,Hampir selalu tepat
+41.446624,-81.662356,Ohio,Cuyahoga,60,91.7,Hampir selalu tepat
+41.471782,-81.656792,Ohio,Cuyahoga,61,78.7,Sering tepat
+41.477011,-81.682383,Ohio,Cuyahoga,61,95.1,Hampir selalu tepat
+41.485007,-112.021476,Utah,Box Elder,61,96.7,Hampir selalu tepat
+41.492117,-81.678449,Ohio,Cuyahoga,60,95.0,Hampir selalu tepat
+41.49511,-71.423705,Rhode Island,Washington,61,98.4,Hampir selalu tepat
+41.49916,-74.00885,New York,Orange,17,94.1,Hampir selalu tepat
+41.512077,-90.624044,Iowa,Scott,20,85.0,Sering tepat
+41.514727,-90.51735,Illinois,Rock Island,61,95.1,Hampir selalu tepat
+41.526885,-88.116474,Illinois,Will,61,96.7,Hampir selalu tepat
+41.530011,-90.587611,Iowa,Scott,61,95.1,Hampir selalu tepat
+41.550556,-73.043611,Connecticut,New Haven,61,93.4,Hampir selalu tepat
+41.551211,-96.146175,Nebraska,Washington,56,98.2,Hampir selalu tepat
+41.55523,-81.575256,Ohio,Cuyahoga,61,95.1,Hampir selalu tepat
+41.573282,-87.406579,Indiana,Lake,20,95.0,Hampir selalu tepat
+41.57862,-87.557406,Illinois,Cook,61,90.2,Hampir selalu tepat
+41.592536,-109.220852,Wyoming,Sweetwater,49,100.0,Hampir selalu tepat
+41.594427,-87.495044,Indiana,Lake,61,96.7,Hampir selalu tepat
+41.598473,-87.342947,Indiana,Lake,20,100.0,Hampir selalu tepat
+41.599751,-93.599504,Iowa,Polk,40,92.5,Hampir selalu tepat
+41.603159,-93.643118,Iowa,Polk,61,91.8,Hampir selalu tepat
+41.605244,-75.95774,Pennsylvania,Wyoming,61,98.4,Hampir selalu tepat
+41.606662,-87.304943,Indiana,Lake,61,85.2,Sering tepat
+41.615237,-71.72,Rhode Island,Kent,61,98.4,Hampir selalu tepat
+41.6175,-87.199167,Indiana,Porter,61,88.5,Sering tepat
+41.62057,-83.64226,Ohio,Lucas,61,95.1,Hampir selalu tepat
+41.635952,-87.442017,Indiana,Lake,20,100.0,Hampir selalu tepat
+41.644067,-83.54616,Ohio,Lucas,61,90.2,Hampir selalu tepat
+41.644722,-76.939167,Pennsylvania,Tioga,60,100.0,Hampir selalu tepat
+41.653501,-87.435561,Indiana,Lake,61,93.4,Hampir selalu tepat
+41.657155,-85.968446,Indiana,Elkhart,61,86.9,Sering tepat
+41.657232,-91.503478,Iowa,Johnson,61,98.4,Hampir selalu tepat
+41.667032,-93.599221,Iowa,Polk,60,93.3,Hampir selalu tepat
+41.670992,-87.732457,Illinois,Cook,61,100.0,Hampir selalu tepat
+41.679867,-83.4785,Ohio,Lucas,61,93.4,Hampir selalu tepat
+41.685707,-71.169235,Massachusetts,Bristol,57,98.2,Hampir selalu tepat
+41.687165,-87.539315,Illinois,Cook,61,93.4,Hampir selalu tepat
+41.69666,-86.214722,Indiana,St. Joseph,61,91.8,Hampir selalu tepat
+41.705226,-76.512726,Pennsylvania,Bradford,57,96.5,Hampir selalu tepat
+41.707212,-86.891216,Indiana,LaPorte,61,91.8,Hampir selalu tepat
+41.726811,-81.242156,Ohio,Lake,61,96.7,Hampir selalu tepat
+41.726892,-122.633579,California,Siskiyou,52,82.7,Sering tepat
+41.7514,-87.713488,Illinois,Cook,61,96.7,Hampir selalu tepat
+41.771071,-88.152534,Illinois,DuPage,61,100.0,Hampir selalu tepat
+41.771444,-72.679923,Connecticut,Hartford,61,95.1,Hampir selalu tepat
+41.771987,-71.427881,Rhode Island,Providence,59,94.9,Hampir selalu tepat
+41.782766,-87.805377,Illinois,Cook,61,95.1,Hampir selalu tepat
+41.784717,-88.329374,Illinois,Kane,61,100.0,Hampir selalu tepat
+41.784722,-72.631667,Connecticut,Hartford,61,93.4,Hampir selalu tepat
+41.80118,-87.832349,Illinois,Cook,61,90.2,Hampir selalu tepat
+41.80546,-107.22695,Wyoming,Carbon,39,100.0,Hampir selalu tepat
+41.807469,-71.412968,Rhode Island,Providence,60,91.7,Hampir selalu tepat
+41.821342,-73.297257,Connecticut,Litchfield,60,95.0,Hampir selalu tepat
+41.823283,-90.211982,Iowa,Clinton,61,90.2,Hampir selalu tepat
+41.841039,-71.36097,Rhode Island,Providence,61,95.1,Hampir selalu tepat
+41.842649,-111.852199,Utah,Cache,61,98.4,Hampir selalu tepat
+41.844722,-79.169722,Pennsylvania,Warren,50,96.0,Hampir selalu tepat
+41.864426,-87.748902,Illinois,Cook,61,98.4,Hampir selalu tepat
+41.867331,-75.686219,Pennsylvania,Susquehanna,61,93.4,Hampir selalu tepat
+41.874668,-71.379971,Rhode Island,Providence,53,94.3,Hampir selalu tepat
+41.874999,-90.177574,Iowa,Clinton,20,90.0,Hampir selalu tepat
+41.876853,-103.656561,Nebraska,Scotts Bluff,31,96.8,Hampir selalu tepat
+41.912739,-87.722673,Illinois,Cook,61,86.9,Sering tepat
+41.965193,-87.876265,Illinois,Cook,61,96.7,Hampir selalu tepat
+41.965485,-87.749928,Illinois,Cook,58,96.6,Hampir selalu tepat
+41.97677,-91.68766,Iowa,Linn,61,96.7,Hampir selalu tepat
+41.98088,-91.65391,Iowa,Linn,61,95.1,Hampir selalu tepat
+41.995568,-83.946559,Michigan,Lenawee,61,95.1,Hampir selalu tepat
+42.021314,-88.282985,Illinois,Kane,61,96.7,Hampir selalu tepat
+42.060285,-87.863225,Illinois,Cook,61,96.7,Hampir selalu tepat
+42.065106,-71.012129,Massachusetts,Plymouth,61,98.4,Hampir selalu tepat
+42.082222,-111.864167,Idaho,Franklin,20,100.0,Hampir selalu tepat
+42.09142,-77.20978,New York,Steuben,61,96.7,Hampir selalu tepat
+42.099699,-71.619399,Massachusetts,Worcester,54,98.1,Hampir selalu tepat
+42.120229,-72.584503,Massachusetts,Hampden,60,96.7,Hampir selalu tepat
+42.139996,-87.799227,Illinois,Cook,61,96.7,Hampir selalu tepat
+42.14175,-80.038611,Pennsylvania,Erie,61,91.8,Hampir selalu tepat
+42.189215,-120.353969,Oregon,Lake,61,80.3,Sering tepat
+42.190296,-121.731369,Oregon,Klamath,61,80.3,Sering tepat
+42.19438,-72.555112,Massachusetts,Hampden,61,95.1,Hampir selalu tepat
+42.221442,-88.242207,Illinois,McHenry,61,98.4,Hampir selalu tepat
+42.228611,-83.208333,Michigan,Wayne,61,98.4,Hampir selalu tepat
+42.240556,-83.599722,Michigan,Washtenaw,61,90.2,Hampir selalu tepat
+42.241229,-70.963346,Massachusetts,Norfolk,61,95.1,Hampir selalu tepat
+42.261669,-83.157893,Michigan,Wayne,61,96.7,Hampir selalu tepat
+42.26381,-71.405658,Massachusetts,Middlesex,61,98.4,Hampir selalu tepat
+42.263955,-71.794322,Massachusetts,Worcester,61,100.0,Hampir selalu tepat
+42.267,-89.08917,Illinois,Winnebago,61,98.4,Hampir selalu tepat
+42.278067,-85.54189,Michigan,Kalamazoo,61,93.4,Hampir selalu tepat
+42.295824,-83.129431,Michigan,Wayne,61,96.7,Hampir selalu tepat
+42.298493,-72.334079,Massachusetts,Hampshire,61,96.7,Hampir selalu tepat
+42.302778,-83.106667,Michigan,Wayne,61,100.0,Hampir selalu tepat
+42.306666,-83.148889,Michigan,Wayne,61,100.0,Hampir selalu tepat
+42.312078,-83.103469,Michigan,Wayne,59,100.0,Hampir selalu tepat
+42.312158,-83.091943,Michigan,Wayne,59,100.0,Hampir selalu tepat
+42.325186,-71.056061,Massachusetts,Suffolk,61,96.7,Hampir selalu tepat
+42.3295,-71.0826,Massachusetts,Suffolk,59,98.3,Hampir selalu tepat
+42.3324,-122.8891,Oregon,Jackson,61,86.9,Sering tepat
+42.348873,-71.097163,Massachusetts,Suffolk,61,98.4,Hampir selalu tepat
+42.349954,-71.059194,Massachusetts,Suffolk,61,95.1,Hampir selalu tepat
+42.385998,-83.266189,Michigan,Wayne,59,76.3,Sering tepat
+42.387222,-71.026111,Massachusetts,Suffolk,61,100.0,Hampir selalu tepat
+42.43084,-83.000138,Michigan,Wayne,61,93.4,Hampir selalu tepat
+42.434139,-123.348466,Oregon,Josephine,61,86.9,Sering tepat
+42.444722,-70.988889,Massachusetts,Essex,46,100.0,Hampir selalu tepat
+42.452299,-73.239648,Massachusetts,Berkshire,42,90.5,Hampir selalu tepat
+42.463063,-83.183199,Michigan,Oakland,46,95.7,Hampir selalu tepat
+42.474642,-70.970816,Massachusetts,Essex,61,98.4,Hampir selalu tepat
+42.49963,-79.31881,New York,Chautauqua,9,88.9,Sering tepat
+42.499844,-96.394755,Iowa,Woodbury,19,89.5,Sering tepat
+42.501543,-92.316017,Iowa,Black Hawk,20,90.0,Hampir selalu tepat
+42.50472,-87.8093,Wisconsin,Kenosha,43,93.0,Hampir selalu tepat
+42.504804,-94.177399,Iowa,Webster,61,85.2,Sering tepat
+42.529999,-108.720003,Wyoming,Fremont,54,100.0,Hampir selalu tepat
+42.605816,-72.596689,Massachusetts,Franklin,61,91.8,Hampir selalu tepat
+42.612085,-71.306986,Massachusetts,Middlesex,61,93.4,Hampir selalu tepat
+42.64225,-73.75464,New York,Albany,61,83.6,Sering tepat
+42.68075,-73.75733,New York,Albany,8,75.0,Sering tepat
+42.69302,-90.69813,Wisconsin,Grant,61,96.7,Hampir selalu tepat
+42.702223,-73.110414,Massachusetts,Berkshire,61,95.1,Hampir selalu tepat
+42.731394,-82.793463,Michigan,Macomb,61,98.4,Hampir selalu tepat
+42.76138,-84.562867,Michigan,Ingham,44,93.2,Hampir selalu tepat
+42.768233,-86.150636,Michigan,Allegan,60,90.0,Hampir selalu tepat
+42.784792,-71.107028,Massachusetts,Essex,61,96.7,Hampir selalu tepat
+42.78943,-96.90383,South Dakota,Clay,58,91.4,Hampir selalu tepat
+42.82231,-106.36501,Wyoming,Natrona,29,100.0,Hampir selalu tepat
+42.842168,-108.736281,Wyoming,Fremont,55,98.2,Hampir selalu tepat
+42.86183,-71.878626,New Hampshire,Hillsborough,61,100.0,Hampir selalu tepat
+42.862531,-71.38014,New Hampshire,Rockingham,61,98.4,Hampir selalu tepat
+42.869824,-109.87076,Wyoming,Sublette,59,100.0,Hampir selalu tepat
+42.876907,-78.809526,New York,Erie,61,93.4,Hampir selalu tepat
+42.885368,-85.679765,Michigan,Kent,58,89.7,Sering tepat
+42.88759,-73.24984,Vermont,Bennington,59,93.2,Hampir selalu tepat
+42.894444,-85.852778,Michigan,Ottawa,61,98.4,Hampir selalu tepat
+42.921107,-78.765825,New York,Erie,56,92.9,Hampir selalu tepat
+42.930521,-72.272332,New Hampshire,Cheshire,61,86.9,Sering tepat
+42.93257,-87.93434,Wisconsin,Milwaukee,61,96.7,Hampir selalu tepat
+42.953336,-82.456229,Michigan,St. Clair,61,95.1,Hampir selalu tepat
+42.984173,-85.671339,Michigan,Kent,59,91.5,Hampir selalu tepat
+42.99328,-78.77153,New York,Erie,9,77.8,Sering tepat
+43.01724,-87.93369,Wisconsin,Milwaukee,61,98.4,Hampir selalu tepat
+43.020075,-88.21507,Wisconsin,Waukesha,61,93.4,Hampir selalu tepat
+43.02421,-108.3637,Wyoming,Fremont,56,100.0,Hampir selalu tepat
+43.05235,-76.05921,New York,Onondaga,54,94.4,Hampir selalu tepat
+43.0733,-89.4358,Wisconsin,Dane,59,96.6,Hampir selalu tepat
+43.075371,-70.748017,New Hampshire,Rockingham,58,94.8,Hampir selalu tepat
+43.081667,-107.549444,Wyoming,Fremont,22,100.0,Hampir selalu tepat
+43.10101,-89.35768,Wisconsin,Dane,61,95.1,Hampir selalu tepat
+43.123704,-94.693518,Iowa,Palo Alto,20,100.0,Hampir selalu tepat
+43.145013,-77.55728,New York,Monroe,61,95.1,Hampir selalu tepat
+43.14618,-77.54817,New York,Monroe,61,95.1,Hampir selalu tepat
+43.274208,-107.691767,Wyoming,Fremont,50,100.0,Hampir selalu tepat
+43.4351,-89.67979,Wisconsin,Sauk,61,91.8,Hampir selalu tepat
+43.45776,-110.79799,Wyoming,Teton,44,100.0,Hampir selalu tepat
+43.46611,-88.62111,Wisconsin,Dodge,61,100.0,Hampir selalu tepat
+43.4983,-87.8102,Wisconsin,Ozaukee,61,96.7,Hampir selalu tepat
+43.52496,-71.466336,New Hampshire,Belknap,61,86.9,Sering tepat
+43.55764,-103.48386,South Dakota,Custer,52,96.2,Hampir selalu tepat
+43.571391,-83.890721,Michigan,Bay,61,98.4,Hampir selalu tepat
+43.58925,-119.04872,Oregon,Harney,61,78.7,Sering tepat
+43.59901,-96.78331,South Dakota,Minnehaha,61,96.7,Hampir selalu tepat
+43.59946,-116.52924,Idaho,Canyon,61,78.7,Sering tepat
+43.608056,-72.982778,Vermont,Rutland,61,82.0,Sering tepat
+43.629605,-72.309499,New Hampshire,Grafton,61,90.2,Hampir selalu tepat
+43.677994,-70.256178,Maine,Cumberland,44,79.5,Sering tepat
+43.744352,-122.480487,Oregon,Lane,61,70.5,Sering meleset
+43.74561,-101.941218,South Dakota,Jackson,61,91.8,Hampir selalu tepat
+43.751577,-105.493081,Wyoming,Campbell,57,98.2,Hampir selalu tepat
+43.799501,-123.053487,Oregon,Lane,61,88.5,Sering tepat
+43.996908,-92.450366,Minnesota,Olmsted,61,93.4,Hampir selalu tepat
+44.007919,-107.956965,Wyoming,Washakie,34,97.1,Hampir selalu tepat
+44.020855,-90.40164,Wisconsin,Monroe,61,93.4,Hampir selalu tepat
+44.026312,-123.083737,Oregon,Lane,61,88.5,Sering tepat
+44.063916,-121.312554,Oregon,Deschutes,61,86.9,Sering tepat
+44.067224,-123.141352,Oregon,Lane,61,90.2,Hampir selalu tepat
+44.076365,-123.0369,Oregon,Lane,61,90.2,Hampir selalu tepat
+44.087397,-103.273777,South Dakota,Pennington,60,98.3,Hampir selalu tepat
+44.089406,-70.214219,Maine,Androscoggin,61,93.4,Hampir selalu tepat
+44.1158,-123.1211,Oregon,Lane,61,91.8,Hampir selalu tepat
+44.1364,-93.9813,Minnesota,Blue Earth,61,91.8,Hampir selalu tepat
+44.288005,-105.517022,Wyoming,Campbell,61,96.7,Hampir selalu tepat
+44.299787,-120.844773,Oregon,Crook,61,73.8,Sering meleset
+44.307,-86.242649,Michigan,Manistee,57,93.0,Hampir selalu tepat
+44.30738,-88.39509,Wisconsin,Outagamie,61,100.0,Hampir selalu tepat
+44.310555,-84.891865,Michigan,Missaukee,61,96.7,Hampir selalu tepat
+44.312319,-69.786717,Maine,Kennebec,61,90.2,Hampir selalu tepat
+44.334686,-90.792025,Wisconsin,Jackson,59,94.9,Hampir selalu tepat
+44.348604,-96.807299,South Dakota,Brookings,60,80.0,Sering tepat
+44.373056,-110.830833,Wyoming,Teton,15,100.0,Hampir selalu tepat
+44.373786,-100.287269,South Dakota,Hughes,61,93.4,Hampir selalu tepat
+44.37705,-68.2609,Maine,Hancock,61,100.0,Hampir selalu tepat
+44.39308,-73.8589,New York,Essex,61,100.0,Hampir selalu tepat
+44.4438,-95.81789,Minnesota,Lyon,61,93.4,Hampir selalu tepat
+44.50729,-87.99344,Wisconsin,Brown,61,96.7,Hampir selalu tepat
+44.524568,-109.06926,Wyoming,Park,60,100.0,Hampir selalu tepat
+44.52839,-72.86884,Vermont,Chittenden,61,100.0,Hampir selalu tepat
+44.551419,-70.546319,Maine,Oxford,61,85.2,Sering tepat
+44.657014,-111.089618,Montana,Gallatin,30,100.0,Hampir selalu tepat
+44.706123,-93.285803,Minnesota,Dakota,58,94.8,Hampir selalu tepat
+44.70735,-89.77192,Wisconsin,Marathon,61,93.4,Hampir selalu tepat
+44.73846,-93.23725,Minnesota,Dakota,61,96.7,Hampir selalu tepat
+44.76249,-91.41445,Wisconsin,Eau Claire,61,93.4,Hampir selalu tepat
+44.791437,-93.512534,Minnesota,Scott,61,100.0,Hampir selalu tepat
+44.815142,-106.955933,Wyoming,Sheridan,61,95.1,Hampir selalu tepat
+44.817398,-68.772762,Maine,Penobscot,52,90.4,Hampir selalu tepat
+44.89965,-97.128802,South Dakota,Codington,61,86.9,Sering tepat
+44.943114,-123.005934,Oregon,Marion,57,87.7,Sering tepat
+44.94805,-93.34315,Minnesota,Hennepin,20,95.0,Hampir selalu tepat
+44.95072,-93.09827,Minnesota,Ramsey,20,90.0,Hampir selalu tepat
+44.95208,-93.24428,Minnesota,Hennepin,61,91.8,Hampir selalu tepat
+44.95366,-93.25821,Minnesota,Hennepin,61,95.1,Hampir selalu tepat
+44.95939,-93.03587,Minnesota,Ramsey,61,91.8,Hampir selalu tepat
+44.963894,-67.061325,Maine,Washington,30,96.7,Hampir selalu tepat
+44.965242,-93.254759,Minnesota,Hennepin,61,91.8,Hampir selalu tepat
+45.008297,-93.277041,Minnesota,Hennepin,61,93.4,Hampir selalu tepat
+45.13768,-93.207615,Minnesota,Anoka,60,90.0,Hampir selalu tepat
+45.181897,-113.890285,Idaho,Lemhi,60,73.3,Sering meleset
+45.206448,-112.64251,Montana,Beaverhead,60,100.0,Hampir selalu tepat
+45.20916,-93.66921,Minnesota,Wright,61,98.4,Hampir selalu tepat
+45.3992,-122.7455,Oregon,Washington,56,98.2,Hampir selalu tepat
+45.468596,-98.494061,South Dakota,Brown,61,93.4,Hampir selalu tepat
+45.496641,-122.602877,Oregon,Multnomah,61,88.5,Sering tepat
+45.528501,-122.972398,Oregon,Washington,61,90.2,Hampir selalu tepat
+45.549839,-94.13345,Minnesota,Stearns,61,93.4,Hampir selalu tepat
+45.56498,-88.80859,Wisconsin,Forest,61,93.4,Hampir selalu tepat
+45.64336,-122.58737,Washington,Clark,59,83.1,Sering tepat
+45.806311,-108.425978,Montana,Yellowstone,57,91.2,Hampir selalu tepat
+46.002602,-112.501247,Montana,Silver Bow,61,96.7,Hampir selalu tepat
+46.011578,-92.487317,Minnesota,Pine,61,91.8,Hampir selalu tepat
+46.243621,-114.158889,Montana,Ravalli,52,78.8,Sering tepat
+46.288877,-85.950227,Michigan,Schoolcraft,51,96.1,Hampir selalu tepat
+46.31932,-119.999677,Washington,Yakima,61,93.4,Hampir selalu tepat
+46.38024,-120.33266,Washington,Yakima,42,97.6,Hampir selalu tepat
+46.39674,-94.1303,Minnesota,Crow Wing,61,85.2,Sering tepat
+46.518119,-87.521557,Michigan,Marquette,61,95.1,Hampir selalu tepat
+46.594952,-120.512283,Washington,Yakima,61,82.0,Sering tepat
+46.60234,-90.65615,Wisconsin,Ashland,61,96.7,Hampir selalu tepat
+46.658762,-112.013089,Montana,Lewis and Clark,61,88.5,Sering tepat
+46.682299,-68.016195,Maine,Aroostook,61,98.4,Hampir selalu tepat
+46.698422,-68.038403,Maine,Aroostook,61,100.0,Hampir selalu tepat
+46.713694,-92.511722,Minnesota,Carlton,61,98.4,Hampir selalu tepat
+46.743657,-92.165998,Minnesota,Saint Louis,61,86.9,Sering tepat
+46.81826,-92.08936,Minnesota,Saint Louis,61,93.4,Hampir selalu tepat
+46.825425,-100.76821,North Dakota,Burleigh,61,95.1,Hampir selalu tepat
+46.842181,-114.021499,Montana,Missoula,45,97.8,Hampir selalu tepat
+46.8505,-111.987164,Montana,Lewis and Clark,60,93.3,Hampir selalu tepat
+46.851811,-95.846272,Minnesota,Becker,54,90.7,Hampir selalu tepat
+46.8943,-103.37853,North Dakota,Billings,60,98.3,Hampir selalu tepat
+46.933754,-96.85535,North Dakota,Cass,61,93.4,Hampir selalu tepat
+46.99364,-120.545,Washington,Kittitas,53,86.8,Sering tepat
+47.012907,-114.224273,Montana,Missoula,60,88.3,Sering tepat
+47.029396,-122.821548,Washington,Thurston,60,95.0,Hampir selalu tepat
+47.048537,-109.455315,Montana,Fergus,61,96.7,Hampir selalu tepat
+47.185833,-101.428056,North Dakota,Oliver,61,95.1,Hampir selalu tepat
+47.1864,-122.4517,Washington,Pierce,56,91.1,Hampir selalu tepat
+47.22634,-122.46256,Washington,Pierce,61,90.2,Hampir selalu tepat
+47.298611,-101.766944,North Dakota,Mercer,61,95.1,Hampir selalu tepat
+47.316577,-116.571281,Idaho,Benewah,51,80.4,Sering tepat
+47.342423,-102.645864,North Dakota,Dunn,61,93.4,Hampir selalu tepat
+47.355332,-68.321106,Maine,Aroostook,61,98.4,Hampir selalu tepat
+47.38443,-94.60166,Minnesota,Cass,61,96.7,Hampir selalu tepat
+47.390821,-122.25585,Washington,King,30,96.7,Hampir selalu tepat
+47.4785,-122.3111,Washington,King,57,100.0,Hampir selalu tepat
+47.498535,-122.278385,Washington,King,60,95.0,Hampir selalu tepat
+47.523355,-92.536305,Minnesota,Saint Louis,61,95.1,Hampir selalu tepat
+47.536389,-116.236667,Idaho,Shoshone,48,70.8,Sering meleset
+47.55975,-122.338265,Washington,King,61,93.4,Hampir selalu tepat
+47.568236,-122.308628,Washington,King,61,98.4,Hampir selalu tepat
+47.5812,-103.2995,North Dakota,McKenzie,61,95.1,Hampir selalu tepat
+47.592675,-122.627397,Washington,Kitsap,61,91.8,Hampir selalu tepat
+47.597222,-122.319722,Washington,King,61,93.4,Hampir selalu tepat
+47.663962,-117.257654,Washington,Spokane,61,88.5,Sering tepat
+47.820308,-112.193636,Montana,Teton,60,96.7,Hampir selalu tepat
+47.878159,-95.029172,Minnesota,Beltrami,61,91.8,Hampir selalu tepat
+47.893611,-122.269722,Washington,Snohomish,57,96.5,Hampir selalu tepat
+47.940861,-101.571583,North Dakota,Ward,61,95.1,Hampir selalu tepat
+47.948622,-91.495574,Minnesota,Lake,61,96.7,Hampir selalu tepat
+47.972085,-89.69098,Minnesota,Cook,61,100.0,Hampir selalu tepat
+48.054315,-122.171529,Washington,Snohomish,60,88.3,Sering tepat
+48.2469,-121.6031,Washington,Snohomish,60,78.3,Sering tepat
+48.317507,-107.862471,Montana,Phillips,61,96.7,Hampir selalu tepat
+48.363694,-114.189272,Montana,Flathead,58,58.6,Sering meleset
+48.391545,-115.553309,Montana,Lincoln,1,100.0,Hampir selalu tepat
+48.39999,-119.51896,Washington,Okanogan,59,79.7,Sering tepat
+48.52059,-122.61428,Washington,Skagit,60,100.0,Hampir selalu tepat
+48.540373,-109.684432,Montana,Hill,59,98.3,Hampir selalu tepat
+48.544448,-117.903425,Washington,Stevens,61,72.1,Sering meleset
+48.607406,-112.36384,Montana,Glacier,61,95.1,Hampir selalu tepat
+48.64193,-102.4018,North Dakota,Burke,61,96.7,Hampir selalu tepat
+48.760036,-122.456463,Washington,Whatcom,61,93.4,Hampir selalu tepat
+58.388497,-134.567237,Alaska,Juneau,18,72.2,Sering meleset
+61.205861,-149.824602,Alaska,Anchorage,57,66.7,Sering meleset
+61.52275,-149.083639,Alaska,Matanuska-Susitna,49,79.6,Sering tepat
+64.762641,-147.310279,Alaska,Fairbanks North Star,52,84.6,Sering tepat
+64.84569,-147.727413,Alaska,Fairbanks North Star,61,88.5,Sering tepat
+64.84593,-147.69327,Alaska,Fairbanks North Star,61,86.9,Sering tepat

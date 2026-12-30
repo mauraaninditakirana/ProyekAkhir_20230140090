@@ -1,0 +1,10 @@
+peringkat,model,jenis,penilaian,r2
+1,RF (lag+spasial),Model machine learning,Baik (memenuhi target),0.8212
+2,Regresi Linear (lag+spasial),Model machine learning,Baik (memenuhi target),0.7988
+3,GBT (lag+spasial),Model machine learning,Baik (memenuhi target),0.7856
+4,Pembanding: kemarin + perubahan tetangga,Pembanding sederhana,Baik (memenuhi target),0.7259
+5,Pembanding: tetangga hari ini,Pembanding sederhana,Kurang (belum memenuhi target),0.6568
+6,RF (lag saja),Model machine learning,Kurang (belum memenuhi target),0.46
+7,Pembanding: persistensi,Pembanding sederhana,Kurang (belum memenuhi target),0.3146
+8,Pembanding: rata-rata 7 hari,Pembanding sederhana,Kurang (belum memenuhi target),0.2387
+9,Pembanding: rata-rata latih,Pembanding sederhana,Kurang (belum memenuhi target),-0.0014
