@@ -14,9 +14,20 @@ Model memperkirakan PM2.5 suatu stasiun pada hari tertentu dari:
 - **pengukuran stasiun-stasiun tetangga** pada hari yang sama dan sehari sebelumnya
   (5 stasiun terdekat dalam radius 150 km, dirata-rata dengan bobot jarak).
 
-Nilai stasiun yang diperkirakan tidak pernah dipakai sebagai fitur. Kegunaannya antara
-lain mengisi data saat alat sebuah stasiun rusak dan memperkirakan PM2.5 di lokasi
-sekitar stasiun.
+Nilai stasiun yang diperkirakan tidak pernah dipakai sebagai fitur.
+
+**Masalah, solusi, dan bukti**
+- **Masalah:** stasiun sering tidak memiliki data pada hari tertentu (alat rusak atau
+  sedang dikalibrasi), sehingga PM2.5 di lokasi itu pada hari tersebut tidak diketahui.
+- **Solusi:** memperkirakan nilainya dari riwayat stasiun itu sendiri dan dari stasiun
+  tetangga pada hari yang sama, dengan model Random Forest di Spark MLlib.
+- **Bukti:** simulasi pada data uji (November–Desember 2025). Nilai stasiun pada hari uji
+  disembunyikan dari model, lalu perkiraannya dibandingkan dengan nilai sebenarnya.
+- **Peran Random Forest:** dipakai pada tahap pemodelan sebagai penghasil perkiraan.
+  Pada preprocessing data tidak diisi atau ditambal, hanya dibersihkan.
+- **Batas:** model belum dipakai untuk mengisi hari kosong yang sungguhan, kekosongan
+  beberapa hari berturut-turut belum diuji, dan ini perkiraan pada hari yang sama, bukan
+  peramalan hari berikutnya.
 
 Perkembangan model:
 1. **Model awal** (lokasi + waktu, pembagian acak): R² 0,331, prediksi mendekati rata-rata.
@@ -180,5 +191,13 @@ Data latih Januari–Oktober (278.054 baris), data uji November–Desember (56.2
 
 Satuan RMSE, MAE, dan bias: µg/m³. Rincian per desil ada di
 `docs/analisis_error_akhir.txt`.
+
+**Mengapa garis aktual dan prediksi pada dashboard tampak hampir sama?** Garis tren harian
+adalah rata-rata seluruh stasiun per hari (61 hari, 1.025 stasiun), sehingga kesalahan yang
+terlalu tinggi dan terlalu rendah saling meniadakan (korelasi 0,998). Pada tingkat stasiun
+per hari hasilnya tidak sempurna: R² 0,821, median selisih 0,82 µg/m³, 57,7% baris dengan
+selisih di bawah 1 µg/m³, dan selisih terbesar 65,5 µg/m³. Tidak ada kebocoran data: data
+uji dipisah menurut waktu, nilai stasiun pada hari yang diperkirakan tidak dipakai sebagai
+fitur, dan AQI tidak dipakai.
 
 **Dashboard Tableau Public:** <https://public.tableau.com/app/profile/maura.anindita.kirana/viz/DashboardPM2_5-20230140090/Dashboard1#1>
