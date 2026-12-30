@@ -136,8 +136,7 @@ variabel `BASE`/`RAW`/`IN` pada skrip. Hasil keluaran tiap langkah tersimpan di 
 - `perbandingan_model_awam.csv` — perbandingan model dengan penilaian Baik / Kurang
   terhadap target R² 0,7, tanpa angka metrik di grafik.
 
-Ketiga file terakhir dibuat oleh `code/09_dashboard_awam.py` dari dua file pertama
-yang bersumber dari langkah 7.
+Ketiga file terakhir dibuat oleh code/09_dashboard_awam.py dari pm25_prediksi_akhir.csv dan perbandingan_model.csv, yang keduanya merupakan keluaran langkah 7.
 
 Kolom `selisih` dihitung sebagai `pm25_prediksi - pm25_aktual`
 (positif = prediksi terlalu tinggi, negatif = terlalu rendah).
