@@ -109,6 +109,9 @@ spark-submit --driver-memory 4g code/07_modeling_akhir.py
 # 8. Analisis kesalahan per desil
 spark-submit code/08_analisis_error.py data/dashboard/pm25_prediksi.csv
 spark-submit code/08_analisis_error.py data/dashboard/pm25_prediksi_akhir.csv
+
+# 9. CSV dashboard versi orang awam (kategori kualitas udara EPA)
+python3 code/09_dashboard_awam.py
 ```
 `code/cek_fitur_spasial.py` adalah eksplorasi kelayakan fitur stasiun tetangga
 (opsional, dijalankan setelah langkah 5).
@@ -124,6 +127,17 @@ variabel `BASE`/`RAW`/`IN` pada skrip. Hasil keluaran tiap langkah tersimpan di 
   berisi kolom prediksi semua model (`pred_rf`, `pred_gbt`, `pred_linear`,
   `pred_rf_lag`) dan baseline (`pred_persistensi`, `pred_tetangga`).
 - `perbandingan_model.csv` — metrik tiap model untuk grafik perbandingan.
+- `pm25_dashboard_awam.csv` — satu baris per stasiun per hari uji, berisi kategori
+  kualitas udara aktual dan prediksi (skala AQI US EPA) serta hasilnya
+  (Tepat / Meleset 1 tingkat).
+- `pm25_stasiun_awam.csv` — satu baris per stasiun, berisi persentase hari yang
+  kategorinya tertebak tepat dan statusnya (Hampir selalu tepat / Sering tepat /
+  Sering meleset). Dipakai untuk peta.
+- `perbandingan_model_awam.csv` — perbandingan model dengan penilaian Baik / Kurang
+  terhadap target R² 0,7, tanpa angka metrik di grafik.
+
+Ketiga file terakhir dibuat oleh `code/09_dashboard_awam.py` dari dua file pertama
+yang bersumber dari langkah 7.
 
 Kolom `selisih` dihitung sebagai `pm25_prediksi - pm25_aktual`
 (positif = prediksi terlalu tinggi, negatif = terlalu rendah).
@@ -140,6 +154,7 @@ ProyekAkhir_20230140090/
 │   ├── 06_fitur_spasial.py      fitur stasiun tetangga
 │   ├── 07_modeling_akhir.py     model akhir dan perbandingan model
 │   ├── 08_analisis_error.py     analisis kesalahan per desil
+│   ├── 09_dashboard_awam.py     CSV dashboard untuk orang awam
 │   └── cek_fitur_spasial.py     eksplorasi kelayakan fitur tetangga
 ├── data/
 │   ├── raw/                     data mentah (tidak di-commit)
