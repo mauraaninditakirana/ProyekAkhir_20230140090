@@ -129,7 +129,7 @@ variabel `BASE`/`RAW`/`IN` pada skrip. Hasil keluaran tiap langkah tersimpan di 
 - `perbandingan_model.csv` — metrik tiap model untuk grafik perbandingan.
 - `pm25_dashboard_awam.csv` — satu baris per stasiun per hari uji, berisi kategori
   kualitas udara aktual dan prediksi (skala AQI US EPA) serta hasilnya
-  (Tepat / Meleset 1 tingkat).
+  (Tepat / Meleset 1 tingkat / Meleset 2 tingkat).
 - `pm25_stasiun_awam.csv` — satu baris per stasiun, berisi persentase hari yang
   kategorinya tertebak tepat dan statusnya (Hampir selalu tepat / Sering tepat /
   Sering meleset). Dipakai untuk peta.
